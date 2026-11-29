@@ -1,0 +1,316 @@
+{
+  "lang": "pl",
+  "name": "Polski",
+  "ogLocale": "pl_PL",
+  "hl": "pl",
+  "screens": "pl",
+  "badge": "/assets/badges/pl.png",
+  "badgeAlt": "Pobierz z Google Play",
+  "getApp": "Pobierz aplikację",
+  "navLabel": "Funkcje",
+  "banner": {
+    "text": "Ta strona jest dostępna po polsku.",
+    "action": "Zobacz po polsku",
+    "close": "Zamknij"
+  },
+  "meta": {
+    "title": "Flight Pass: portfel kart pokładowych, mapa podróży, przewodniki",
+    "description": "Wszystkie karty pokładowe w jednej aplikacji na Androida, także offline. Alerty o bramce i opóźnieniach, mapa odwiedzonych krajów i przewodniki. Za darmo.",
+    "ogTitle": "Flight Pass: każdy lot, każdy kraj, jedna aplikacja",
+    "ogDescription": "Wszystkie karty pokładowe w jednym portfelu, Twój lot od bramki do taśmy bagażowej, mapa odwiedzonych krajów i to, co warto sprawdzić przed każdą podróżą.",
+    "ogImageAlt": "Flight Pass: dowolna linia lotnicza, jeden portfel. Karta pokładowa z LAX do JFK i powiadomienie o bramce.",
+    "appAlternateName": "Portfel kart pokładowych"
+  },
+  "hero": {
+    "eyebrow": "Karty pokładowe · mapa podróży · przewodniki po krajach",
+    "h1": "Każdy lot,\nkażdy kraj.",
+    "accent": "Jedna aplikacja.",
+    "text": "Wszystkie karty pokładowe w jednym portfelu, gotowe przy bramce nawet bez zasięgu. Śledź swój lot od bramki aż do taśmy bagażowej, zaznaczaj na mapie odwiedzone kraje i sprawdzaj, czego potrzebujesz przed każdą podróżą.",
+    "chips": [
+      "Za darmo",
+      "Bez konta",
+      "Każda linia lotnicza",
+      "Działa offline"
+    ],
+    "altHome": "Nadchodzące i minione loty na ekranie głównym Flight Pass",
+    "altWorld": "Karta Świat: globus z odwiedzonymi krajami i Twoje postępy na każdym kontynencie"
+  },
+  "features": [
+    {
+      "id": "passes",
+      "nav": "Karty",
+      "tag": "Portfel kart pokładowych",
+      "h2": "Karta pokładowa każdej linii, gotowa przy bramce",
+      "text": "Wszystkie karty pokładowe, od wszystkich linii lotniczych, w jednym miejscu. Zaimportuj PDF z e-maila po odprawie, zrzut ekranu, plik .pkpass albo zdjęcie papierowej karty. Flight Pass odczyta kod kreskowy i uzupełni dane lotu. Przy bramce kod otwiera się na pełnym ekranie, z jasnością ustawioną na maksimum.",
+      "points": [
+        "PDF, zrzut ekranu, zdjęcie lub .pkpass",
+        "Działa z każdą linią lotniczą",
+        "Kod kreskowy działa offline",
+        "Przesiadki we właściwej kolejności"
+      ],
+      "shot": "pass",
+      "alt": "Karta pokładowa we Flight Pass z kodem QR, miejscem, terminalem, bramką i godziną odlotu"
+    },
+    {
+      "id": "flights",
+      "nav": "Loty",
+      "tag": "Szczegóły lotu",
+      "h2": "Status na żywo, lotniska odlotu i przylotu oraz Twój samolot",
+      "text": "Status na żywo z terminalem, bramką i nową godziną, gdy lot jest opóźniony. Dotknij lotniska, by zobaczyć czas lokalny, drogi startowe i pogodę na przylot. Dotknij samolotu, by zobaczyć jego zdjęcie, zasięg i liczbę miejsc, a także liczbę Twoich lotów tym samolotem.",
+      "points": [
+        "Status na żywo i opóźnienia",
+        "Terminal i bramka",
+        "Pogoda na przylot",
+        "Zdjęcie i dane samolotu"
+      ],
+      "shot": "delayed",
+      "alt": "Opóźniony lot we Flight Pass z nową godziną odlotu"
+    },
+    {
+      "id": "alerts",
+      "nav": "Powiadomienia",
+      "tag": "Powiadomienia",
+      "h2": "Twoja bramka, zanim o nią zapytasz",
+      "text": "Przypomnienie przed wyjściem z domu, z terminalem, bramką i miejscem. W powietrzu odliczanie do lądowania, a na koniec podróży numer taśmy bagażowej. Dotknij dowolnego powiadomienia, aby otworzyć kartę pokładową.",
+      "points": [
+        "Terminal, bramka i miejsce przed wyjściem z domu",
+        "Ostrzeżenie, gdy lot jest opóźniony",
+        "Taśma bagażowa po wylądowaniu",
+        "Najbliższy lot w widżecie na ekranie głównym"
+      ],
+      "shot": "notifications",
+      "alt": "Powiadomienia Flight Pass: bramka i miejsce przed odlotem, godzina lądowania w trakcie lotu, taśma bagażowa po wylądowaniu"
+    },
+    {
+      "id": "world",
+      "nav": "Świat",
+      "tag": "Mapa podróży",
+      "h2": "Wszystkie odwiedzone kraje i te z Twojej listy",
+      "text": "Twoje loty same wypełniają mapę, a kraje odwiedzone wcześniej możesz dodać ręcznie. Zaznacz te, które chcesz zobaczyć, a potem zaliczaj je jeden po drugim i patrz, jak rosną Twoje postępy na każdym kontynencie.",
+      "points": [
+        "Odwiedzone i Chcę jechać",
+        "195 krajów, 6 kontynentów",
+        "Wyszukiwanie kraju, miasta lub lotniska",
+        "Udostępnij swoją mapę"
+      ],
+      "shot": "world",
+      "alt": "Odwiedzone kraje: 36 z 195, z postępami na każdym kontynencie"
+    },
+    {
+      "id": "guides",
+      "nav": "Przewodniki",
+      "tag": "Przewodniki po krajach",
+      "h2": "Przewodnik po każdym kraju, w porównaniu z domem",
+      "text": "Przed wyjazdem sprawdź, czy na Twój paszport potrzebna jest wiza, jakie szczepienia są zalecane i czy Twoje wtyczki pasują. Na miejscu zobacz walutę po dzisiejszym kursie, po której stronie jeżdżą samochody, czy wodę z kranu można pić i pod jakie numery dzwonić w nagłych wypadkach.",
+      "points": [
+        "Wiza na Twój paszport",
+        "Szczepienia i zdrowie",
+        "Wtyczki: czy potrzebna przejściówka?",
+        "Roaming i zalecenia dla podróżnych",
+        "Waluta po dzisiejszym kursie",
+        "Strona ruchu",
+        "Woda z kranu",
+        "Numery alarmowe"
+      ],
+      "shot": "guide",
+      "alt": "Przewodnik po Francji: waluta w porównaniu z domem, strona ruchu, woda z kranu i różnica czasu",
+      "float": "welcome",
+      "floatAlt": "Powiadomienie po wylądowaniu: witamy w Indiach, nie pij wody z kranu, ruch lewostronny i ile warte jest 500 rupii"
+    },
+    {
+      "id": "stats",
+      "nav": "Statystyki",
+      "tag": "Statystyki",
+      "h2": "Historia Twoich podróży na globusie 3D",
+      "text": "Każda przeleciana trasa na globusie, który możesz obracać i przybliżać. Przeleciany dystans, godziny w powietrzu oraz ulubione linie, lotniska i samoloty, od początku albo rok po roku. Naciśnij odtwarzanie, by w krótkiej animacji przeżyć swoje podróże jeszcze raz, lot po locie, przez wszystkie kraje z Twoich lotów.",
+      "points": [
+        "Dystans i czas w powietrzu",
+        "Najczęstsze trasy, linie i samoloty",
+        "Rok po roku",
+        "Udostępnij obraz swojego globusa"
+      ],
+      "shot": "stats",
+      "alt": "Globus 3D ze wszystkimi przelecianymi trasami i pokonanym dystansem"
+    }
+  ],
+  "steps": {
+    "h2": "Karta pokładowa w telefonie w trzech krokach",
+    "lead": "Bez instalowania aplikacji linii lotniczej przed każdą podróżą. Odpraw się jak zwykle, a potem trzymaj wszystkie karty w jednym miejscu.",
+    "items": [
+      {
+        "h3": "Odpraw się w linii lotniczej",
+        "p": "Online, w aplikacji linii albo przy stanowisku. Kartę pokładową dostajesz jako PDF, kartę mobilną lub na papierze."
+      },
+      {
+        "h3": "Dodaj ją do Flight Pass",
+        "p": "Udostępnij PDF lub zrzut ekranu z e-maila, otwórz plik .pkpass albo zrób zdjęcie papierowej karty. Flight Pass odczyta kod kreskowy i uzupełni dane lotu."
+      },
+      {
+        "h3": "Pokaż ją przy bramce",
+        "p": "Przed odlotem powiadomienie podaje Twój terminal i bramkę. Dotknij go, a kod kreskowy otworzy się na pełnym ekranie, z maksymalną jasnością."
+      }
+    ]
+  },
+  "faq": {
+    "nav": "FAQ",
+    "h2": "Pytania",
+    "items": [
+      {
+        "q": "Czy Flight Pass działa z moją linią lotniczą?",
+        "a": "Tak, jeśli Twoja linia wydaje kartę pokładową z kodem kreskowym. Flight Pass odczytuje standardowy kod kreskowy z mobilnych, PDF-owych i papierowych kart pokładowych, więc działa zarówno z tradycyjnymi, jak i tanimi liniami."
+      },
+      {
+        "q": "Jak otworzyć kartę pokładową .pkpass na Androidzie?",
+        "a": "Otwórz lub udostępnij plik .pkpass do Flight Pass. Aplikacja zaimportuje kartę z kodem kreskowym, a także godzinę boardingu, terminal, bramkę i godzinę jej zamknięcia, jeśli linia je podaje."
+      },
+      {
+        "q": "Czy aplikacja działa offline na lotnisku?",
+        "a": "Tak. Karty pokładowe są zapisane w Twoim telefonie, więc kod kreskowy otwiera się bez zasięgu. Status lotu na żywo, pogoda i kursy walut wymagają połączenia."
+      },
+      {
+        "q": "Czy mogę zaznaczać odwiedzone kraje?",
+        "a": "Tak. Każdy kraj, do którego lecisz, trafia na Twoją mapę, a te odwiedzone wcześniej możesz dodać sam. Możesz też prowadzić listę krajów, które chcesz odwiedzić, i śledzić postępy na każdym kontynencie."
+      },
+      {
+        "q": "Czy Flight Pass powie mi, czy potrzebuję wizy?",
+        "a": "Tak. Wystarczy, że dodasz w ustawieniach kraj swojego paszportu, nic więcej, a każdy przewodnik pokaże, czego potrzebujesz na krótki pobyt turystyczny: bez wizy, e-wiza, wiza po przylocie albo wiza przed wyjazdem, oraz jak długo możesz zostać. Przed rezerwacją sprawdź to w ambasadzie."
+      },
+      {
+        "q": "Czy na wyjazd potrzebuję przejściówki do gniazdek?",
+        "a": "Każdy przewodnik porównuje miejscowe wtyczki z tymi z Twojego kraju i mówi, czy Twoje pasują, czy potrzebujesz przejściówki. Informuje też, gdy napięcie jest inne."
+      },
+      {
+        "q": "Czy mogę zobaczyć, jakim samolotem lecę?",
+        "a": "Tak, gdy linia go przydzieli. Dotknij samolotu na karcie pokładowej, aby zobaczyć jego zdjęcie, zasięg i liczbę miejsc, a także liczbę Twoich lotów tym typem."
+      },
+      {
+        "q": "Czy Flight Pass jest darmowy?",
+        "a": "Tak. Darmowa wersja wyświetla reklamy, a jednorazowy zakup w Google Play je usuwa."
+      },
+      {
+        "q": "Co się stanie, gdy zmienię telefon?",
+        "a": "Zachowasz wszystko. Włącz w ustawieniach kopię zapasową na Dysku Google, a Flight Pass raz dziennie zapisze Twoje karty na Twoim własnym Dysku Google. Na nowym telefonie po otwarciu aplikacji dotknij „Przywróć z Dysku Google”: wrócą karty pokładowe, kraje z Twojej mapy i wszystkie statystyki. Usunięcie reklam jest powiązane z Twoim kontem Google, więc ono też wróci."
+      },
+      {
+        "q": "Czy potrzebuję konta?",
+        "a": "Bez konta i bez rejestracji. Kopia zapasowa kart na Twoim własnym Dysku Google jest opcjonalna."
+      }
+    ]
+  },
+  "private": {
+    "h2": "Twoje karty należą do Ciebie",
+    "text": "Karty pokładowe są zapisane w Twoim telefonie, bez konta i bez żadnego mojego serwera po drodze. Tylko anonimowe statystyki i raporty awarii pomagają mi ulepszać aplikację. <a href=\"/privacy/\">Przeczytaj politykę prywatności (po angielsku)</a>."
+  },
+  "cta": {
+    "h2": "Kolejna podróż w planach?",
+    "lead": "Za darmo w Google Play, dla każdej linii lotniczej, która wydaje kartę pokładową z kodem kreskowym."
+  },
+  "foot": {
+    "privacy": "Polityka prywatności",
+    "terms": "Warunki korzystania",
+    "contact": "Kontakt",
+    "language": "Język",
+    "copyright": "© 2026 Studio Bridoux AB. Google Play i logo Google Play są znakami towarowymi Google LLC."
+  },
+  "countries": {
+    "dir": "kraje",
+    "nav": "Przewodniki po krajach",
+    "browse": "Przeglądaj przewodniki po 195 krajach",
+    "indexTitle": "Przewodniki po 195 krajach: gniazdka, pieniądze, woda",
+    "indexDescription": "Najważniejsze informacje o 195 krajach: wtyczki i napięcie, waluta, strona ruchu, woda z kranu, numery alarmowe, język i święta.",
+    "indexEyebrow": "Przewodniki po krajach",
+    "indexH1": "Najważniejsze informacje o 195 krajach",
+    "indexLead": "Wtyczki, pieniądze, jazda samochodem, woda z kranu, numery alarmowe i święta. We Flight Pass każdy przewodnik jest też porównany z Twoim krajem i Twoim paszportem.",
+    "eyebrow": "Przewodnik dla podróżnych",
+    "title": "{name}: przewodnik, gniazdka, pieniądze, wiza",
+    "description": "{name} w skrócie: typy wtyczek i napięcie, waluta, strona ruchu, woda z kranu, numery alarmowe, język i święta.",
+    "lead": "Co sprawdzić przed wyjazdem i na miejscu. Stan na: {checked}.",
+    "before": "Przed wyjazdem",
+    "there": "Na miejscu",
+    "about": "{name} w skrócie",
+    "holidays": "Święta",
+    "holidaysNone": "Brak świąt w ciągu najbliższych 12 miesięcy.",
+    "holidaysNote": "Nazwy świąt po angielsku.",
+    "visa": "Wiza",
+    "visaV": "Zależy od paszportu",
+    "visaDepends": "Zależy od Twojego paszportu.",
+    "visaLink": "Zobacz w aplikacji zasady wjazdu dla Twojego paszportu",
+    "health": "Zdrowie",
+    "healthCdc": "Przeczytaj zalecenia CDC",
+    "healthLink": "Zobacz listę szczepień w aplikacji",
+    "plugs": "Wtyczki",
+    "plugsV": "Typ {types} · {volts} V",
+    "plugsDepends": "Zależy od Twojego kraju.",
+    "plugsLink": "Sprawdź w aplikacji, czy Twoje wtyczki pasują",
+    "currency": "Waluta",
+    "currencyLink": "Porównaj z walutą swojego kraju w aplikacji",
+    "time": "Czas",
+    "timeV": "Zależy od tego, gdzie mieszkasz",
+    "timeLink": "Porównaj różnicę czasu w aplikacji",
+    "road": "Na drodze",
+    "roadL": "Ruch lewostronny",
+    "roadR": "Ruch prawostronny",
+    "water": "Woda z kranu",
+    "waterS": "Można pić",
+    "waterV": "Bezpieczna w niektórych miejscach",
+    "waterVDetail": "Pij butelkowaną, gdy masz wątpliwości",
+    "waterU": "Nie pij wody z kranu",
+    "waterUDetail": "Pij wodę butelkowaną lub przegotowaną. Unikaj też lodu.",
+    "emergency": "Numery alarmowe",
+    "sos": {
+      "all": "Wszystkie nagłe wypadki",
+      "police": "Policja",
+      "ambulance": "Pogotowie",
+      "fire": "Straż pożarna"
+    },
+    "language": "Język",
+    "alsoSpoken": "Inne języki: {list}",
+    "hello": "Dzień dobry: {word}",
+    "alcohol": "Alkohol",
+    "alcoholFrom": "Od {age} lat",
+    "alcoholFromBeer": "Piwo i wino od {age} lat",
+    "alcoholSpirits": "Mocne alkohole od {age} lat",
+    "alcoholNoAge": "Brak ustawowego minimalnego wieku",
+    "alcoholRestricted": "Tylko w licencjonowanych miejscach",
+    "alcoholRestrictedDetail": "Niektóre regiony nie pozwalają wcale",
+    "alcoholBanned": "Alkohol jest nielegalny",
+    "alcoholBannedDetail": "Także dla odwiedzających",
+    "weekend": "Weekend",
+    "weekendDays": {
+      "fri-fri": "Piątek",
+      "fri-sat": "Piątek i sobota",
+      "fri+sun": "Piątek i niedziela",
+      "sun-sun": "Niedziela"
+    },
+    "capital": "Stolica",
+    "population": "Ludność",
+    "density": "Gęstość: {n} os./km²",
+    "area": "Powierzchnia",
+    "continent": "Kontynent",
+    "callingCode": "Numer kierunkowy",
+    "continents": {
+      "EU": "Europa",
+      "AS": "Azja",
+      "AF": "Afryka",
+      "NA": "Ameryka Północna",
+      "SA": "Ameryka Południowa",
+      "OC": "Oceania"
+    },
+    "faqH2": "Pytania",
+    "qVisa": "{name}: czy potrzebuję wizy?",
+    "aVisa": "To zależy od Twojego paszportu i długości pobytu. Wystarczy, że dodasz we Flight Pass kraj swojego paszportu, nic więcej, a przewodnik „{name}” pokaże, czego potrzebujesz na krótki pobyt turystyczny: bez wizy, e-wiza, wiza po przylocie albo wiza przed wyjazdem, oraz jak długo możesz zostać.",
+    "qPlugs": "{name}: jakie wtyczki i napięcie?",
+    "aPlugs": "Wtyczki typu {types}, {volts} V.\nFlight Pass porównuje je z wtyczkami z Twojego kraju i mówi, czy potrzebujesz przejściówki.",
+    "qWater": "{name}: czy wodę z kranu można pić?",
+    "qRoad": "{name}: ruch lewostronny czy prawostronny?",
+    "qSos": "{name}: jaki jest numer alarmowy?",
+    "qCurrency": "{name}: jaka waluta obowiązuje?",
+    "aCurrency": "{currency} ({code}). Flight Pass przelicza kwoty na Twoją walutę po dzisiejszym kursie.",
+    "ctaH2": "{name}: przewodnik w porównaniu z Twoim krajem",
+    "ctaLead": "Flight Pass porównuje wtyczki, pieniądze i czas z Twoim krajem, pokazuje zasady wjazdu dla Twojego paszportu, a gdy tam polecisz, dodaje do mapy podróży nowy kraj: {name}.",
+    "more": "Więcej przewodników: {continent}",
+    "all": "Wszystkie przewodniki po krajach",
+    "search": "Szukaj kraju",
+    "searchNone": "Nie znaleziono kraju."
+  }
+}

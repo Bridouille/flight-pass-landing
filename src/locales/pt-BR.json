@@ -1,0 +1,316 @@
+{
+  "lang": "pt-BR",
+  "name": "Português (Brasil)",
+  "ogLocale": "pt_BR",
+  "hl": "pt-BR",
+  "screens": "pt-br",
+  "badge": "/assets/badges/pt-br.png",
+  "badgeAlt": "Disponível no Google Play",
+  "getApp": "Baixar o app",
+  "navLabel": "Recursos",
+  "banner": {
+    "text": "Esta página também está disponível em português.",
+    "action": "Ver em português",
+    "close": "Fechar"
+  },
+  "meta": {
+    "title": "Flight Pass: cartão de embarque, mapa de viagens e guia de países",
+    "description": "Todos os seus cartões de embarque em um app Android, mesmo offline. Avisos de portão e atraso, mapa dos países visitados e guia de cada país. Grátis.",
+    "ogTitle": "Flight Pass: cada voo, cada país, um só app",
+    "ogDescription": "Guarde todos os seus cartões de embarque em uma carteira, acompanhe o voo do portão até a esteira de bagagem, marque no mapa os países visitados e veja o que precisa antes de cada viagem.",
+    "ogImageAlt": "Flight Pass: qualquer companhia aérea, uma só carteira. Um cartão de embarque de LAX para JFK e uma notificação do portão.",
+    "appAlternateName": "Carteira de cartões de embarque"
+  },
+  "hero": {
+    "eyebrow": "Cartões de embarque · mapa de viagens · guias de países",
+    "h1": "Cada voo,\ncada país.",
+    "accent": "Um só app.",
+    "text": "Guarde todos os seus cartões de embarque em uma carteira, prontos no portão mesmo sem sinal. Acompanhe seu voo do portão até a esteira de bagagem, marque no mapa os países onde você já esteve e veja o que precisa antes de cada viagem.",
+    "chips": [
+      "Grátis",
+      "Sem conta",
+      "Qualquer companhia",
+      "Funciona offline"
+    ],
+    "altHome": "Seus próximos voos e os anteriores na tela inicial do Flight Pass",
+    "altWorld": "A aba Mundo: um globo com os países que você visitou e seu progresso em cada continente"
+  },
+  "features": [
+    {
+      "id": "passes",
+      "nav": "Cartões",
+      "tag": "Carteira de cartões de embarque",
+      "h2": "O cartão de embarque de qualquer companhia, pronto no portão",
+      "text": "Guarde todos os seus cartões de embarque, de todas as companhias aéreas, em um só lugar. Importe o PDF do e-mail de check-in, uma captura de tela, um arquivo .pkpass ou uma foto do cartão impresso. O Flight Pass lê o código de barras e preenche os dados do voo. No portão, o código abre em tela cheia, com brilho máximo.",
+      "points": [
+        "PDF, captura de tela, foto ou .pkpass",
+        "Funciona com qualquer companhia aérea",
+        "Código de barras funciona offline",
+        "Conexões na ordem certa"
+      ],
+      "shot": "pass",
+      "alt": "Um cartão de embarque no Flight Pass com o código QR, assento, terminal, portão e horário de partida"
+    },
+    {
+      "id": "flights",
+      "nav": "Voos",
+      "tag": "Detalhes do voo",
+      "h2": "Status ao vivo, seus aeroportos de partida e chegada, e seu avião",
+      "text": "Status ao vivo com o terminal, o portão e o novo horário quando o voo atrasa. Toque em um aeroporto para ver o horário local, as pistas e o clima na chegada. Toque no avião para ver a foto, a autonomia e os assentos, e quantas vezes você já voou nele.",
+      "points": [
+        "Status ao vivo e atrasos",
+        "Terminal e portão",
+        "Clima na chegada",
+        "Foto e dados do avião"
+      ],
+      "shot": "delayed",
+      "alt": "Um voo atrasado no Flight Pass, com o novo horário de partida"
+    },
+    {
+      "id": "alerts",
+      "nav": "Avisos",
+      "tag": "Notificações",
+      "h2": "Seu portão antes mesmo de você procurar",
+      "text": "Um lembrete antes de sair, com seu terminal, portão e assento. Uma contagem regressiva até o pouso durante o voo, e a esteira de bagagem no fim da viagem. Toque em qualquer um deles para abrir seu cartão de embarque.",
+      "points": [
+        "Terminal, portão e assento antes de sair",
+        "Um aviso quando o voo atrasa",
+        "Esteira de bagagem ao pousar",
+        "Próximo voo em um widget na tela inicial"
+      ],
+      "shot": "notifications",
+      "alt": "Notificações do Flight Pass: portão e assento antes da partida, horário de pouso durante o voo, esteira de bagagem depois do pouso"
+    },
+    {
+      "id": "world",
+      "nav": "Mundo",
+      "tag": "Mapa de viagens",
+      "h2": "Todos os países onde você já esteve, e os que estão na sua lista",
+      "text": "Seus voos preenchem o mapa sozinhos, e você pode adicionar os países que visitou antes. Marque os que quer conhecer, depois colecione um por um e veja seu progresso crescer em cada continente.",
+      "points": [
+        "Visitados e Quero ir",
+        "195 países, 6 continentes",
+        "Busque um país, cidade ou aeroporto",
+        "Compartilhe seu mapa"
+      ],
+      "shot": "world",
+      "alt": "36 de 195 países visitados, com o progresso em cada continente"
+    },
+    {
+      "id": "guides",
+      "nav": "Guias",
+      "tag": "Guias de países",
+      "h2": "Um guia para cada país, comparado com sua casa",
+      "text": "Antes de ir, veja se seu passaporte precisa de visto, quais vacinas são recomendadas e se seus plugues servem nas tomadas. Chegando lá, veja a moeda com a cotação do dia, de que lado os carros andam, se a água da torneira é segura e os números para ligar em uma emergência.",
+      "points": [
+        "Visto para o seu passaporte",
+        "Vacinas e saúde",
+        "Tomadas: preciso de adaptador?",
+        "Roaming e orientações de viagem",
+        "Moeda com a cotação do dia",
+        "Lado da via",
+        "Água da torneira",
+        "Números de emergência"
+      ],
+      "shot": "guide",
+      "alt": "O guia da França: moeda comparada com a de casa, lado da via, água da torneira e diferença de horário",
+      "float": "welcome",
+      "floatAlt": "Uma notificação ao pousar: boas-vindas à Índia, não beba água da torneira, os carros andam pela esquerda, e quanto valem 500 rúpias"
+    },
+    {
+      "id": "stats",
+      "nav": "Estatísticas",
+      "tag": "Estatísticas",
+      "h2": "Seu histórico de viagens em um globo 3D",
+      "text": "Todas as rotas que você voou, desenhadas em um globo que você pode girar e ampliar. Distância percorrida, horas no ar e suas companhias, aeroportos e aviões favoritos, desde sempre ou ano a ano. Aperte o play para reviver suas viagens em uma animação curta, voo após voo, por todos os países para onde você voou.",
+      "points": [
+        "Distância e tempo no ar",
+        "Principais rotas, companhias e aviões",
+        "Ano a ano",
+        "Compartilhe uma imagem do seu globo"
+      ],
+      "shot": "stats",
+      "alt": "Um globo 3D com todas as rotas voadas e a distância percorrida"
+    }
+  ],
+  "steps": {
+    "h2": "Seu cartão de embarque no celular em três passos",
+    "lead": "Nada de instalar o app de uma companhia aérea a cada viagem. Faça o check-in como sempre e guarde todos os seus cartões em um só lugar.",
+    "items": [
+      {
+        "h3": "Faça o check-in com a companhia aérea",
+        "p": "No site, no app da companhia ou no balcão. Você recebe o cartão de embarque em PDF, no celular ou em papel."
+      },
+      {
+        "h3": "Adicione ao Flight Pass",
+        "p": "Compartilhe o PDF ou a captura de tela do seu e-mail, abra o arquivo .pkpass ou tire uma foto do cartão impresso. O Flight Pass lê o código de barras e preenche os dados do voo."
+      },
+      {
+        "h3": "Mostre no portão",
+        "p": "Antes da partida, uma notificação traz seu terminal e portão. Toque nela e o código de barras abre em tela cheia, com brilho máximo."
+      }
+    ]
+  },
+  "faq": {
+    "nav": "Perguntas",
+    "h2": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "O Flight Pass funciona com a minha companhia aérea?",
+        "a": "Sim, se a sua companhia emite um cartão de embarque com código de barras. O Flight Pass lê o código de barras padrão impresso nos cartões de embarque no celular, em PDF e em papel, então funciona tanto com companhias tradicionais quanto com as de baixo custo."
+      },
+      {
+        "q": "Como abrir um cartão de embarque .pkpass no Android?",
+        "a": "Abra ou compartilhe o arquivo .pkpass com o Flight Pass. Ele importa o cartão com o código de barras e também o horário de embarque, o terminal, o portão e o horário de fechamento do portão, quando a companhia aérea os inclui."
+      },
+      {
+        "q": "Funciona offline no aeroporto?",
+        "a": "Sim. Seus cartões de embarque ficam salvos no celular, então o código de barras abre sem sinal. O status do voo ao vivo, o clima e as cotações precisam de conexão."
+      },
+      {
+        "q": "Posso acompanhar os países que já visitei?",
+        "a": "Sim. Cada país para onde você voa entra no seu mapa, e você pode adicionar os que visitou antes. Você também pode manter uma lista dos países que quer conhecer e ver seu progresso em cada continente."
+      },
+      {
+        "q": "O Flight Pass diz se preciso de visto?",
+        "a": "Sim. Basta adicionar o país do seu passaporte nas configurações, nada mais, e cada guia mostra o que é exigido para uma curta estadia como turista: sem visto, e-Visa, visto na chegada ou visto antes do voo, e quanto tempo você pode ficar. Confirme com a embaixada antes de reservar."
+      },
+      {
+        "q": "Preciso de adaptador de tomada na viagem?",
+        "a": "Cada guia compara as tomadas do país com as do seu país e diz se seus plugues servem ou se você precisa de um adaptador. Ele também avisa quando a voltagem é diferente."
+      },
+      {
+        "q": "Posso ver em qual avião vou voar?",
+        "a": "Sim, assim que a companhia aérea definir o avião. Toque no avião no seu cartão de embarque para ver a foto, a autonomia e o número de assentos, e quantas vezes você já voou nesse modelo."
+      },
+      {
+        "q": "O Flight Pass é grátis?",
+        "a": "Sim. A versão gratuita mostra anúncios, e uma compra única no Google Play remove os anúncios."
+      },
+      {
+        "q": "O que acontece se eu trocar de celular?",
+        "a": "Você não perde nada. Ative o backup no Google Drive nas configurações, e o Flight Pass faz backup dos seus cartões no seu próprio Google Drive uma vez por dia. No celular novo, toque em \"Restaurar do Google Drive\" ao abrir o app: seus cartões de embarque, os países do seu mapa e todas as suas estatísticas voltam. A remoção dos anúncios fica vinculada à sua Conta do Google, então ela volta também."
+      },
+      {
+        "q": "Preciso criar uma conta?",
+        "a": "Sem conta e sem cadastro. O backup dos cartões no seu próprio Google Drive é opcional."
+      }
+    ]
+  },
+  "private": {
+    "h2": "Seus cartões são só seus",
+    "text": "Seus cartões de embarque ficam salvos no seu celular, sem conta e sem nenhum servidor meu no meio. Só estatísticas anônimas e relatórios de falhas me ajudam a melhorar o app. <a href=\"/privacy/\">Leia a política de privacidade (em inglês)</a>."
+  },
+  "cta": {
+    "h2": "Pronto para a próxima viagem?",
+    "lead": "Grátis no Google Play, para qualquer companhia aérea que emita cartão de embarque com código de barras."
+  },
+  "foot": {
+    "privacy": "Política de privacidade",
+    "terms": "Termos de uso",
+    "contact": "Contato",
+    "language": "Idioma",
+    "copyright": "© 2026 Studio Bridoux AB. Google Play e o logotipo do Google Play são marcas da Google LLC."
+  },
+  "countries": {
+    "dir": "paises",
+    "nav": "Guias de países",
+    "browse": "Veja os guias de 195 países",
+    "indexTitle": "Guias de 195 países: tomadas, dinheiro, água",
+    "indexDescription": "O essencial para viajar a 195 países: tomadas e voltagem, moeda, lado da via, água da torneira, números de emergência, idioma e feriados.",
+    "indexEyebrow": "Guias de países",
+    "indexH1": "O essencial para viajar a 195 países",
+    "indexLead": "Tomadas, dinheiro, trânsito, água da torneira, números de emergência e feriados. No Flight Pass, cada guia também é comparado com o seu país e o seu passaporte.",
+    "eyebrow": "Guia de viagem",
+    "title": "{name}: guia de viagem, tomadas, dinheiro, visto",
+    "description": "{name} em resumo: tipos de tomada e voltagem, moeda, lado da via, água da torneira, números de emergência, idioma e feriados.",
+    "lead": "O que conferir antes de ir e quando chegar. Verificado em {checked}.",
+    "before": "Antes de ir",
+    "there": "Chegando lá",
+    "about": "{name} em resumo",
+    "holidays": "Feriados",
+    "holidaysNone": "Nenhum feriado previsto nos próximos 12 meses.",
+    "holidaysNote": "Nomes dos feriados em inglês.",
+    "visa": "Visto",
+    "visaV": "Depende do seu passaporte",
+    "visaDepends": "Depende do seu passaporte.",
+    "visaLink": "Veja as regras de entrada para você no app",
+    "health": "Saúde",
+    "healthCdc": "Leia as orientações do CDC",
+    "healthLink": "Veja sua lista de vacinas no app",
+    "plugs": "Tomadas",
+    "plugsV": "Tipo {types} · {volts} V",
+    "plugsDepends": "Depende do seu país.",
+    "plugsLink": "Veja no app se seus plugues servem",
+    "currency": "Moeda",
+    "currencyLink": "Compare com a moeda do seu país no app",
+    "time": "Horário",
+    "timeV": "Depende de onde você mora",
+    "timeLink": "Compare a diferença de horário no app",
+    "road": "No trânsito",
+    "roadL": "Os carros andam pela esquerda",
+    "roadR": "Os carros andam pela direita",
+    "water": "Água da torneira",
+    "waterS": "Segura para beber",
+    "waterV": "Segura em alguns lugares",
+    "waterVDetail": "Beba água engarrafada se tiver dúvida",
+    "waterU": "Não beba água da torneira",
+    "waterUDetail": "Beba água mineral ou fervida. Evite gelo também.",
+    "emergency": "Números de emergência",
+    "sos": {
+      "all": "Todas as emergências",
+      "police": "Polícia",
+      "ambulance": "Ambulância",
+      "fire": "Bombeiros"
+    },
+    "language": "Idioma",
+    "alsoSpoken": "Também se fala: {list}",
+    "hello": "Olá: {word}",
+    "alcohol": "Álcool",
+    "alcoholFrom": "A partir de {age} anos",
+    "alcoholFromBeer": "Cerveja e vinho a partir de {age} anos",
+    "alcoholSpirits": "Destilados a partir de {age} anos",
+    "alcoholNoAge": "Sem idade mínima por lei",
+    "alcoholRestricted": "Só em locais autorizados",
+    "alcoholRestrictedDetail": "Algumas áreas não permitem nada",
+    "alcoholBanned": "Álcool é ilegal",
+    "alcoholBannedDetail": "Para visitantes também",
+    "weekend": "Fim de semana",
+    "weekendDays": {
+      "fri-fri": "Sexta-feira",
+      "fri-sat": "Sexta e sábado",
+      "fri+sun": "Sexta e domingo",
+      "sun-sun": "Domingo"
+    },
+    "capital": "Capital",
+    "population": "População",
+    "density": "{n} hab./km²",
+    "area": "Área",
+    "continent": "Continente",
+    "callingCode": "Código de discagem",
+    "continents": {
+      "EU": "Europa",
+      "AS": "Ásia",
+      "AF": "África",
+      "NA": "América do Norte",
+      "SA": "América do Sul",
+      "OC": "Oceania"
+    },
+    "faqH2": "Perguntas frequentes",
+    "qVisa": "{name}: preciso de visto?",
+    "aVisa": "Depende do seu passaporte e do tempo de estadia. Basta adicionar o país do seu passaporte no Flight Pass, nada mais, e o guia do destino {name} mostra o que você precisa para uma curta estadia como turista: sem visto, e-Visa, visto na chegada ou visto antes do voo, e quanto tempo você pode ficar.",
+    "qPlugs": "{name}: qual tomada e qual voltagem?",
+    "aPlugs": "Tomada tipo {types}, {volts} V.\nO Flight Pass compara com as tomadas do seu país e diz se você precisa de adaptador.",
+    "qWater": "{name}: dá para beber a água da torneira?",
+    "qRoad": "{name}: de que lado os carros andam?",
+    "qSos": "{name}: qual é o número de emergência?",
+    "qCurrency": "{name}: qual é a moeda?",
+    "aCurrency": "Moeda oficial: {currency} ({code}). O Flight Pass mostra quanto vale na sua moeda, com a cotação do dia.",
+    "ctaH2": "{name}: seu guia, comparado com sua casa",
+    "ctaLead": "Destino {name}: o Flight Pass compara tomadas, dinheiro e horário com o seu país, mostra as regras de entrada para o seu passaporte e adiciona o país ao seu mapa de viagens quando você voar para lá.",
+    "more": "Mais guias: {continent}",
+    "all": "Todos os guias de países",
+    "search": "Buscar um país",
+    "searchNone": "Nenhum país encontrado."
+  }
+}

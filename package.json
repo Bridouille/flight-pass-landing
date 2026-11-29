@@ -1,0 +1,13 @@
+{
+  "name": "flight-pass-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --serve",
+    "build": "node build.mjs",
+    "screens": "python3 scripts/import_screens.py",
+    "import": "python3 scripts/import_app_strings.py && python3 scripts/import_country_data.py && python3 scripts/import_screens.py",
+    "strings": "python3 scripts/import_app_strings.py",
+    "countries": "python3 scripts/import_country_data.py"
+  }
+}

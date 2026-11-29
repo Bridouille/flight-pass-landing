@@ -1,0 +1,316 @@
+{
+  "lang": "tr",
+  "name": "Türkçe",
+  "ogLocale": "tr_TR",
+  "hl": "tr",
+  "screens": "tr",
+  "badge": "/assets/badges/tr.png",
+  "badgeAlt": "Google Play'den alın",
+  "getApp": "Uygulamayı indir",
+  "navLabel": "Özellikler",
+  "banner": {
+    "text": "Bu sayfa Türkçe olarak da mevcut.",
+    "action": "Türkçe görüntüle",
+    "close": "Kapat"
+  },
+  "meta": {
+    "title": "Flight Pass: Biniş Kartı Cüzdanı, Seyahat Haritası, Ülke Rehberi",
+    "description": "Tüm biniş kartlarınız tek bir Android uygulamasında, çevrimdışı bile. Kapı ve rötar bildirimleri, gidilen ülkeler haritası ve ülke rehberleri. Ücretsiz.",
+    "ogTitle": "Flight Pass: her uçuş, her ülke, tek uygulama",
+    "ogDescription": "Tüm biniş kartlarınız tek cüzdanda. Uçuşunuzu kapıdan bagaj bandına kadar takip edin, gittiğiniz ülkeleri haritada görün ve her yolculuktan önce neye ihtiyacınız olduğuna bakın.",
+    "ogImageAlt": "Flight Pass: her havayolu, tek cüzdan. LAX'ten JFK'ye bir biniş kartı ve bir kapı bildirimi.",
+    "appAlternateName": "Biniş Kartı Cüzdanı"
+  },
+  "hero": {
+    "eyebrow": "Biniş kartları · seyahat haritası · ülke rehberleri",
+    "h1": "Her uçuş,\nher ülke.",
+    "accent": "Tek uygulama.",
+    "text": "Tüm biniş kartlarınız tek cüzdanda, şebeke olmasa bile kapıda hazır. Uçuşunuzu kapıdan bagaj bandına kadar takip edin, gittiğiniz ülkeleri haritada işaretleyin ve her yolculuktan önce neye ihtiyacınız olduğuna bakın.",
+    "chips": [
+      "Ücretsiz",
+      "Hesap yok",
+      "Her havayolu",
+      "Çevrimdışı çalışır"
+    ],
+    "altHome": "Flight Pass ana ekranında yaklaşan ve geçmiş uçuşlarınız",
+    "altWorld": "Dünya sekmesi: gittiğiniz ülkeleri gösteren bir küre ve her kıtadaki ilerlemeniz"
+  },
+  "features": [
+    {
+      "id": "passes",
+      "nav": "Kartlar",
+      "tag": "Biniş kartı cüzdanı",
+      "h2": "Her havayolunun biniş kartı, kapıda hazır",
+      "text": "Tüm havayollarından tüm biniş kartlarınız tek bir yerde. Check-in e-postanızdaki PDF'i, bir ekran görüntüsünü, bir .pkpass dosyasını veya kağıt kartınızın fotoğrafını içe aktarın. Flight Pass barkodu okur ve uçuş bilgilerini doldurur. Kapıda kod, tam ekran ve en yüksek parlaklıkta açılır.",
+      "points": [
+        "PDF, ekran görüntüsü, fotoğraf veya .pkpass",
+        "Her havayoluyla çalışır",
+        "Barkod çevrimdışı açılır",
+        "Aktarmalar doğru sırayla"
+      ],
+      "shot": "pass",
+      "alt": "Flight Pass'te QR kodu, koltuk, terminal, kapı ve kalkış saatiyle bir biniş kartı"
+    },
+    {
+      "id": "flights",
+      "nav": "Uçuşlar",
+      "tag": "Uçuş ayrıntıları",
+      "h2": "Canlı güncellemeler, kalkış ve varış havalimanlarınız ve uçağınız",
+      "text": "Terminal, kapı ve rötar olduğunda yeni saatle birlikte canlı uçuş durumu. Bir havalimanına dokunun: yerel saati, pistleri ve indiğinizde hava durumunu görün. Uçağa dokunun: fotoğrafını, menzilini, koltuk sayısını ve onunla kaç kez uçtuğunuzu görün.",
+      "points": [
+        "Canlı durum ve rötarlar",
+        "Terminal ve kapı",
+        "İndiğinizde hava durumu",
+        "Uçağın fotoğrafı ve özellikleri"
+      ],
+      "shot": "delayed",
+      "alt": "Flight Pass'te yeni kalkış saatiyle rötarlı bir uçuş"
+    },
+    {
+      "id": "alerts",
+      "nav": "Bildirimler",
+      "tag": "Bildirimler",
+      "h2": "Siz sormadan kapınız önünüzde",
+      "text": "Yola çıkmadan önce terminal, kapı ve koltuğunuzla bir hatırlatma. Havadayken inişe geri sayım, yolculuğun sonunda da bagaj bandı. Herhangi birine dokunun, biniş kartınız açılsın.",
+      "points": [
+        "Yola çıkmadan önce terminal, kapı ve koltuk",
+        "Rötar olduğunda haber",
+        "İndiğinizde bagaj bandı",
+        "Ana ekran widget'ında sonraki uçuş"
+      ],
+      "shot": "notifications",
+      "alt": "Flight Pass bildirimleri: kalkıştan önce kapı ve koltuk, uçuş sırasında iniş saati, inişten sonra bagaj bandı"
+    },
+    {
+      "id": "world",
+      "nav": "Dünya",
+      "tag": "Seyahat haritası",
+      "h2": "Gittiğiniz tüm ülkeler ve listenizdekiler",
+      "text": "Uçuşlarınız haritayı sizin yerinize doldurur, daha önce gittiğiniz ülkeleri de ekleyebilirsiniz. Sırada görmek istediklerinizi işaretleyin, sonra onları birer birer toplayın ve her kıtadaki ilerlemenizin büyüdüğünü izleyin.",
+      "points": [
+        "Gidilen ve gitmek istenen",
+        "195 ülke, 6 kıta",
+        "Ülke, şehir veya havalimanı arayın",
+        "Haritanızı paylaşın"
+      ],
+      "shot": "world",
+      "alt": "195 ülkeden 36'sına gidilmiş, her kıta için ilerleme"
+    },
+    {
+      "id": "guides",
+      "nav": "Rehberler",
+      "tag": "Ülke rehberleri",
+      "h2": "Her ülke için bir rehber, kendi ülkenizle karşılaştırmalı",
+      "text": "Yola çıkmadan önce pasaportunuzla vize gerekip gerekmediğine, hangi aşıların önerildiğine ve fişlerinizin prizlere uyup uymadığına bakın. Oraya vardığınızda para birimini bugünkü kurla, trafiğin hangi yönden aktığını, musluk suyunun içilip içilmeyeceğini ve acil durum numaralarını görün.",
+      "points": [
+        "Pasaportunuza göre vize",
+        "Aşılar ve sağlık",
+        "Prizler: adaptör gerekir mi?",
+        "Dolaşım ve seyahat tavsiyeleri",
+        "Bugünkü kurla para birimi",
+        "Trafik yönü",
+        "Musluk suyu",
+        "Acil durum numaraları"
+      ],
+      "shot": "guide",
+      "alt": "Fransa rehberi: kendi para biriminizle karşılaştırma, trafik yönü, musluk suyu ve saat farkı",
+      "float": "welcome",
+      "floatAlt": "İnişte bir bildirim: Hindistan'a hoş geldiniz, musluk suyu içmeyin, trafik soldan akar ve 500 rupinin ne ettiği"
+    },
+    {
+      "id": "stats",
+      "nav": "İstatistikler",
+      "tag": "İstatistikler",
+      "h2": "Seyahat geçmişiniz 3D bir dünya küresinde",
+      "text": "Uçtuğunuz her güzergâh, döndürüp yakınlaştırabileceğiniz bir küre üzerinde. Uçulan mesafe, havada geçen süre ve en sevdiğiniz havayolları, havalimanları ve uçaklar; tüm zamanlar için ya da yıl yıl. Oynat'a basın ve uçtuğunuz tüm ülkeler boyunca, uçuş uçuş, seyahatlerinizi kısa bir animasyonla yeniden yaşayın.",
+      "points": [
+        "Mesafe ve havada geçen süre",
+        "En çok uçulan güzergâhlar, havayolları ve uçaklar",
+        "Yıl yıl",
+        "Kürenizin görselini paylaşın"
+      ],
+      "shot": "stats",
+      "alt": "Uçulan tüm güzergâhlarla 3D bir küre ve katedilen mesafe"
+    }
+  ],
+  "steps": {
+    "h2": "Üç adımda biniş kartınız telefonunuzda",
+    "lead": "Her yolculuk için ayrı bir havayolu uygulaması kurmanıza gerek yok. Her zamanki gibi check-in yapın, sonra tüm kartlarınızı tek bir yerde saklayın.",
+    "items": [
+      {
+        "h3": "Havayolunuzla check-in yapın",
+        "p": "İnternetten, havayolunun uygulamasında veya kontuarda. Biniş kartınızı PDF, mobil kart veya kağıt olarak alırsınız."
+      },
+      {
+        "h3": "Flight Pass'e ekleyin",
+        "p": "E-postanızdaki PDF'i veya ekran görüntüsünü paylaşın, .pkpass dosyasını açın ya da kağıt kartın fotoğrafını çekin. Flight Pass barkodu okur ve uçuş bilgilerini doldurur."
+      },
+      {
+        "h3": "Kapıda gösterin",
+        "p": "Kalkıştan önce bir bildirim terminalinizi ve kapınızı getirir. Dokunun, barkod tam ekran ve en yüksek parlaklıkta açılsın."
+      }
+    ]
+  },
+  "faq": {
+    "nav": "SSS",
+    "h2": "Sorular",
+    "items": [
+      {
+        "q": "Flight Pass benim havayolumla çalışır mı?",
+        "a": "Evet, havayolunuz size barkodlu bir biniş kartı veriyorsa. Flight Pass mobil, PDF ve kağıt biniş kartlarında basılı standart barkodu okur; bu yüzden hem tam hizmet veren hem de düşük maliyetli havayollarıyla çalışır."
+      },
+      {
+        "q": "Android'de .pkpass biniş kartını nasıl açarım?",
+        "a": ".pkpass dosyasını Flight Pass ile açın veya paylaşın. Kart barkoduyla birlikte içe aktarılır; havayolu eklediyse biniş saati, terminal, kapı ve kapı kapanış saati de gelir."
+      },
+      {
+        "q": "Havalimanında çevrimdışı çalışır mı?",
+        "a": "Evet. Biniş kartlarınız telefonunuzda saklanır, bu yüzden barkod şebeke olmadan da açılır. Canlı uçuş durumu, hava durumu ve döviz kurları için bağlantı gerekir."
+      },
+      {
+        "q": "Gittiğim ülkeleri takip edebilir miyim?",
+        "a": "Evet. Uçtuğunuz her ülke haritanıza eklenir, daha önce gittiklerinizi de ekleyebilirsiniz. Gitmek istediğiniz ülkelerin bir listesini tutabilir ve her kıtadaki ilerlemenizi görebilirsiniz."
+      },
+      {
+        "q": "Flight Pass vize gerekip gerekmediğini söyler mi?",
+        "a": "Evet. Ayarlardan yalnızca pasaportunuzun ülkesini ekleyin, başka bir şey gerekmez. Her ülke rehberi kısa bir turistik ziyaret için ne gerektiğini gösterir: vize yok, e-Vize, varışta vize veya uçmadan önce vize, ve ne kadar kalabileceğiniz. Rezervasyondan önce konsoloslukla teyit edin."
+      },
+      {
+        "q": "Yolculuğum için priz adaptörü gerekir mi?",
+        "a": "Her ülke rehberi oradaki prizleri kendi ülkenizdekilerle karşılaştırır ve fişlerinizin uyup uymadığını ya da adaptör gerekip gerekmediğini söyler. Voltaj farklıysa bunu da belirtir."
+      },
+      {
+        "q": "Hangi uçakla uçtuğumu görebilir miyim?",
+        "a": "Evet, havayolu uçağı belirlediğinde. Biniş kartınızdaki uçağa dokunun: fotoğrafını, menzilini, koltuk sayısını ve bu tipte kaç kez uçtuğunuzu görün."
+      },
+      {
+        "q": "Flight Pass ücretsiz mi?",
+        "a": "Evet. Ücretsiz sürümde reklam var; Google Play'de tek seferlik bir satın alımla reklamlar kalkar."
+      },
+      {
+        "q": "Telefonumu değiştirirsem ne olur?",
+        "a": "Hiçbir şey kaybolmaz. Ayarlardan Google Drive yedeklemesini açın, Flight Pass kartlarınızı günde bir kez kendi Google Drive'ınıza yedeklesin. Yeni telefonunuzda uygulamayı açınca \"Google Drive'dan geri yükle\"ye dokunun: biniş kartlarınız, haritanızdaki ülkeler ve tüm istatistikleriniz geri gelir. Reklamsız sürüm Google hesabınıza bağlıdır, o da geri gelir."
+      },
+      {
+        "q": "Hesap gerekiyor mu?",
+        "a": "Hesap yok, kayıt yok. Kartlarınızı kendi Google Drive'ınıza yedeklemek isteğe bağlıdır."
+      }
+    ]
+  },
+  "private": {
+    "h2": "Kartlarınız size ait",
+    "text": "Biniş kartlarınız telefonunuzda saklanır; hesap yok, arada benim bir sunucum da yok. Uygulamayı geliştirmeme yalnızca anonim istatistikler ve hata raporları yardımcı olur. <a href=\"/privacy/\">Gizlilik politikasını okuyun (İngilizce)</a>."
+  },
+  "cta": {
+    "h2": "Sonraki yolculuğunuza hazır mısınız?",
+    "lead": "Google Play'de ücretsiz; barkodlu biniş kartı veren her havayolu için."
+  },
+  "foot": {
+    "privacy": "Gizlilik politikası",
+    "terms": "Kullanım koşulları",
+    "contact": "İletişim",
+    "language": "Dil",
+    "copyright": "© 2026 Studio Bridoux AB. Google Play ve Google Play logosu, Google LLC'nin ticari markalarıdır."
+  },
+  "countries": {
+    "dir": "ulkeler",
+    "nav": "Ülke rehberleri",
+    "browse": "195 ülkenin rehberlerine göz atın",
+    "indexTitle": "195 ülke için seyahat rehberi: priz, para, su",
+    "indexDescription": "195 ülke için seyahat bilgileri: priz tipleri ve voltaj, para birimi, trafik yönü, musluk suyu, acil durum numaraları, dil ve resmi tatiller.",
+    "indexEyebrow": "Ülke rehberleri",
+    "indexH1": "195 ülke için seyahat bilgileri",
+    "indexLead": "Prizler, para, trafik, musluk suyu, acil durum numaraları ve resmi tatiller. Flight Pass'te her rehber ayrıca kendi ülkeniz ve pasaportunuzla karşılaştırılır.",
+    "eyebrow": "Seyahat rehberi",
+    "title": "{name}: seyahat rehberi, priz, para, vize",
+    "description": "{name}: seyahat bilgileri. Priz tipleri ve voltaj, para birimi, trafik yönü, musluk suyu, acil durum numaraları, dil ve resmi tatiller.",
+    "lead": "Yola çıkmadan önce ve oraya vardığınızda nelere bakmalı. Son kontrol: {checked}.",
+    "before": "Yola çıkmadan önce",
+    "there": "Oraya vardığınızda",
+    "about": "{name}: bir bakışta",
+    "holidays": "Resmi tatiller",
+    "holidaysNone": "Önümüzdeki 12 ay için listelenen resmi tatil yok.",
+    "holidaysNote": "Tatil adları İngilizce gösterilir.",
+    "visa": "Vize",
+    "visaV": "Pasaportunuza bağlı",
+    "visaDepends": "Pasaportunuza bağlı.",
+    "visaLink": "Size özel giriş kurallarını uygulamada görün",
+    "health": "Sağlık",
+    "healthCdc": "CDC tavsiyelerini okuyun",
+    "healthLink": "Aşı listenizi uygulamada görün",
+    "plugs": "Prizler",
+    "plugsV": "Tip {types} · {volts} V",
+    "plugsDepends": "Kendi ülkenize bağlı.",
+    "plugsLink": "Fişlerinizin uyup uymadığını uygulamada kontrol edin",
+    "currency": "Para birimi",
+    "currencyLink": "Kendi para biriminizle uygulamada karşılaştırın",
+    "time": "Saat",
+    "timeV": "Yaşadığınız yere bağlı",
+    "timeLink": "Saat farkını uygulamada karşılaştırın",
+    "road": "Trafik",
+    "roadL": "Trafik soldan akar",
+    "roadR": "Trafik sağdan akar",
+    "water": "Musluk suyu",
+    "waterS": "İçilebilir",
+    "waterV": "Bazı yerlerde güvenli",
+    "waterVDetail": "Emin olmadığınız yerde şişe suyu için",
+    "waterU": "Musluk suyu içmeyin",
+    "waterUDetail": "Şişe suyu ya da kaynatılmış su için. Buzdan da kaçının.",
+    "emergency": "Acil durum numaraları",
+    "sos": {
+      "all": "Tüm acil durumlar",
+      "police": "Polis",
+      "ambulance": "Ambulans",
+      "fire": "İtfaiye"
+    },
+    "language": "Dil",
+    "alsoSpoken": "Konuşulan diğer diller: {list}",
+    "hello": "Merhaba: {word}",
+    "alcohol": "Alkol",
+    "alcoholFrom": "{age} yaşından itibaren",
+    "alcoholFromBeer": "Bira ve şarap için {age} yaşından itibaren",
+    "alcoholSpirits": "Sert içkiler {age} yaşından itibaren",
+    "alcoholNoAge": "Yasal bir yaş sınırı yok",
+    "alcoholRestricted": "Yalnızca ruhsatlı yerlerde",
+    "alcoholRestrictedDetail": "Bazı bölgeler hiç izin vermez",
+    "alcoholBanned": "Alkol yasa dışı",
+    "alcoholBannedDetail": "Ziyaretçiler için de",
+    "weekend": "Hafta sonu",
+    "weekendDays": {
+      "fri-fri": "Cuma",
+      "fri-sat": "Cuma ve cumartesi",
+      "fri+sun": "Cuma ve pazar",
+      "sun-sun": "Pazar"
+    },
+    "capital": "Başkent",
+    "population": "Nüfus",
+    "density": "km² başına {n} kişi",
+    "area": "Yüzölçümü",
+    "continent": "Kıta",
+    "callingCode": "Telefon kodu",
+    "continents": {
+      "EU": "Avrupa",
+      "AS": "Asya",
+      "AF": "Afrika",
+      "NA": "Kuzey Amerika",
+      "SA": "Güney Amerika",
+      "OC": "Okyanusya"
+    },
+    "faqH2": "Sorular",
+    "qVisa": "{name}: vize gerekir mi?",
+    "aVisa": "Pasaportunuza ve ne kadar kalacağınıza bağlı. Flight Pass'e yalnızca pasaportunuzun ülkesini ekleyin, başka bir şey gerekmez. {name} rehberi kısa bir turistik ziyaret için ne gerektiğini gösterir: vize yok, e-Vize, varışta vize veya uçmadan önce vize, ve ne kadar kalabileceğiniz.",
+    "qPlugs": "{name}: hangi prizler ve voltaj?",
+    "aPlugs": "Priz tipi {types}, {volts} V.\nFlight Pass bunları kendi ülkenizin fişleriyle karşılaştırır ve adaptör gerekip gerekmediğini söyler.",
+    "qWater": "{name}: musluk suyu içilebilir mi?",
+    "qRoad": "{name}: trafik hangi yönden akar?",
+    "qSos": "{name}: acil durum numarası nedir?",
+    "qCurrency": "{name}: hangi para birimi kullanılır?",
+    "aCurrency": "{currency} ({code}). Flight Pass bunun kendi para biriminizde ne ettiğini bugünkü kurla gösterir.",
+    "ctaH2": "{name}: rehberiniz, kendi ülkenizle karşılaştırmalı",
+    "ctaLead": "Flight Pass prizleri, parayı ve saati kendi ülkenizle karşılaştırır, pasaportunuz için giriş kurallarını gösterir. Oraya uçtuğunuzda {name} seyahat haritanıza eklenir.",
+    "more": "{continent}: diğer rehberler",
+    "all": "Tüm ülke rehberleri",
+    "search": "Ülke ara",
+    "searchNone": "Eşleşen ülke yok."
+  }
+}

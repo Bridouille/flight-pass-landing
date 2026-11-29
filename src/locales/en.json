@@ -1,0 +1,316 @@
+{
+  "lang": "en",
+  "name": "English",
+  "ogLocale": "en_US",
+  "hl": "en",
+  "screens": "en",
+  "badge": "/assets/badges/en.png",
+  "badgeAlt": "Get it on Google Play",
+  "getApp": "Get the app",
+  "navLabel": "Features",
+  "banner": {
+    "text": "This page is available in English.",
+    "action": "View in English",
+    "close": "Close"
+  },
+  "meta": {
+    "title": "Flight Pass: Boarding Pass Wallet, Travel Map and Country Guides",
+    "description": "Every boarding pass in one Android app, even offline. Gate and delay alerts, a map of the countries you've visited, and a guide to every country. Free.",
+    "ogTitle": "Flight Pass: every flight, every country, one app",
+    "ogDescription": "Keep every boarding pass in one wallet, follow your flight from gate to baggage belt, map the countries you've visited and check what you need before each trip.",
+    "ogImageAlt": "Flight Pass: any airline, one wallet. A boarding pass from LAX to JFK and a gate notification.",
+    "appAlternateName": "Flight Boarding Pass Wallet"
+  },
+  "hero": {
+    "eyebrow": "Boarding passes · travel map · country guides",
+    "h1": "Every flight,\nevery country.",
+    "accent": "One app.",
+    "text": "Keep every boarding pass in one wallet, ready at the gate even with no signal. Follow your flight from the gate to the baggage belt, map the countries you've been to, and check what you need before each trip.",
+    "chips": [
+      "Free",
+      "No account",
+      "Any airline",
+      "Works offline"
+    ],
+    "altHome": "Your upcoming and previous flights on the Flight Pass home screen",
+    "altWorld": "The World tab: a globe with the countries you've visited, and your progress on each continent"
+  },
+  "features": [
+    {
+      "id": "passes",
+      "nav": "Passes",
+      "tag": "Boarding pass wallet",
+      "h2": "Any airline's boarding pass, ready at the gate",
+      "text": "Keep every boarding pass, from every airline, in one place. Import the PDF from your check-in email, a screenshot, a .pkpass file or a photo of a paper pass. Flight Pass reads the barcode and fills in the flight. At the gate, the code opens full screen at full brightness.",
+      "points": [
+        "PDF, screenshot, photo or .pkpass",
+        "Works with any airline",
+        "Barcode works offline",
+        "Connections in order"
+      ],
+      "shot": "pass",
+      "alt": "A boarding pass in Flight Pass with its QR code, seat, terminal, gate and departure time"
+    },
+    {
+      "id": "flights",
+      "nav": "Flights",
+      "tag": "Flight details",
+      "h2": "Live updates, your departure and arrival airports, and your aircraft",
+      "text": "Live status with the terminal, the gate, and the new time when you're delayed. Tap an airport for its local time, its runways and the weather when you land. Tap the aircraft for its photo, range and seats, and how many times you've flown it.",
+      "points": [
+        "Live status and delays",
+        "Terminal and gate",
+        "Weather when you land",
+        "Aircraft photo and specs"
+      ],
+      "shot": "delayed",
+      "alt": "A delayed flight in Flight Pass, with its new departure time"
+    },
+    {
+      "id": "alerts",
+      "nav": "Alerts",
+      "tag": "Notifications",
+      "h2": "Your gate before you ask",
+      "text": "A reminder before you leave with your terminal, gate and seat. A countdown to landing while you're in the air, and the baggage belt at the end of your trip. Tap any of them to open your boarding pass.",
+      "points": [
+        "Terminal, gate and seat before you leave",
+        "A heads-up when you're delayed",
+        "Baggage belt when you land",
+        "Next flight on a home screen widget"
+      ],
+      "shot": "notifications",
+      "alt": "Flight Pass notifications: gate and seat before departure, landing time during the flight, baggage belt after landing"
+    },
+    {
+      "id": "world",
+      "nav": "World",
+      "tag": "Travel map",
+      "h2": "Every country you've been to, and the ones on your list",
+      "text": "Your flights fill in the map for you, and you can add the countries you visited before. Mark the ones you want to see next, then collect them one by one and watch your progress grow on every continent.",
+      "points": [
+        "Visited and want to go",
+        "195 countries, 6 continents",
+        "Search a country, city or airport",
+        "Share your map"
+      ],
+      "shot": "world",
+      "alt": "36 of 195 countries visited, with progress for each continent"
+    },
+    {
+      "id": "guides",
+      "nav": "Guides",
+      "tag": "Country guides",
+      "h2": "A guide to every country, compared with home",
+      "text": "Before you go, check whether your passport needs a visa, which vaccines are advised and whether your plugs fit. Once you're there, see the currency at today's rate, which side cars drive on, whether the tap water is safe and the numbers to call in an emergency.",
+      "points": [
+        "Visa for your passport",
+        "Vaccines and health",
+        "Plugs: do I need an adapter?",
+        "Roaming and travel advice",
+        "Currency at today's rate",
+        "Side of the road",
+        "Tap water",
+        "Emergency numbers"
+      ],
+      "shot": "guide",
+      "alt": "The France guide: currency compared with home, side of the road, tap water and time difference",
+      "float": "welcome",
+      "floatAlt": "A notification on landing: welcome to India, don't drink tap water, cars drive on the left, and what 500 rupees is worth"
+    },
+    {
+      "id": "stats",
+      "nav": "Stats",
+      "tag": "Stats",
+      "h2": "Your travel history on a 3D globe",
+      "text": "Every route you've flown, drawn on a globe you can turn and zoom. Distance flown, hours in the air, and your favorite airlines, airports and aircraft, for all time or year by year. Press play to relive your travels in a short animation, flight after flight, across every country you've flown to.",
+      "points": [
+        "Distance and time in the air",
+        "Top routes, airlines and aircraft",
+        "Year by year",
+        "Share a picture of your globe"
+      ],
+      "shot": "stats",
+      "alt": "A 3D globe with every route flown, and the distance flown"
+    }
+  ],
+  "steps": {
+    "h2": "Your boarding pass on your phone in three steps",
+    "lead": "No airline app to install for every trip. Check in as usual, then keep all your passes in one place.",
+    "items": [
+      {
+        "h3": "Check in with your airline",
+        "p": "Online, in the airline's app or at the desk. You get your boarding pass as a PDF, a mobile pass or on paper."
+      },
+      {
+        "h3": "Add it to Flight Pass",
+        "p": "Share the PDF or screenshot from your email, open the .pkpass file, or take a photo of the paper pass. Flight Pass reads the barcode and fills in the flight."
+      },
+      {
+        "h3": "Show it at the gate",
+        "p": "Before departure, a notification brings your terminal and gate. Tap it and the barcode opens full screen, at full brightness."
+      }
+    ]
+  },
+  "faq": {
+    "nav": "FAQ",
+    "h2": "Questions",
+    "items": [
+      {
+        "q": "Does Flight Pass work with my airline?",
+        "a": "Yes, if your airline gives you a boarding pass with a barcode. Flight Pass reads the standard barcode printed on mobile, PDF and paper boarding passes, so it works with full-service and low-cost airlines alike."
+      },
+      {
+        "q": "How do I open a .pkpass boarding pass on Android?",
+        "a": "Open or share the .pkpass file with Flight Pass. It imports the pass with its barcode, and also the boarding time, terminal, gate and gate closing time when the airline includes them."
+      },
+      {
+        "q": "Does it work offline at the airport?",
+        "a": "Yes. Your boarding passes are stored on your phone, so the barcode opens with no signal. Live flight status, weather and exchange rates need a connection."
+      },
+      {
+        "q": "Can I track the countries I've visited?",
+        "a": "Yes. Every country you fly to is added to your map, and you can add the ones you visited before. You can also keep a list of the countries you want to visit, and see your progress on each continent."
+      },
+      {
+        "q": "Does Flight Pass tell me if I need a visa?",
+        "a": "Yes. Just add the country of your passport in the settings, nothing else, and each country guide shows what it needs for a short tourist stay: no visa, an e-Visa, a visa on arrival or a visa before you fly, and how long you can stay. Check with the embassy before you book."
+      },
+      {
+        "q": "Do I need a plug adapter for my trip?",
+        "a": "Each country guide compares its plugs with the ones from your home country, and tells you whether yours fit or you need an adapter. It also tells you when the voltage is different."
+      },
+      {
+        "q": "Can I see which aircraft I'm flying on?",
+        "a": "Yes, once the airline has assigned one. Tap the aircraft on your boarding pass to see its photo, range and number of seats, and how many times you've flown on that type."
+      },
+      {
+        "q": "Is Flight Pass free?",
+        "a": "Yes. The free version shows ads, and a one-time purchase on Google Play removes them."
+      },
+      {
+        "q": "What happens if I change phones?",
+        "a": "You keep everything. Turn on Google Drive backup in the settings, and Flight Pass backs up your passes to your own Google Drive once a day. On your new phone, tap \"Restore from Google Drive\" when you open the app: your boarding passes, the countries on your map and all your stats come back. Removing ads is tied to your Google account, so that comes back too."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No account and no sign-up. Backing up your passes to your own Google Drive is optional."
+      }
+    ]
+  },
+  "private": {
+    "h2": "Your passes stay yours",
+    "text": "Your boarding passes are stored on your phone, with no account and no server of mine in between. Only anonymous statistics and crash reports help me improve the app. <a href=\"/privacy/\">Read the privacy policy</a>."
+  },
+  "cta": {
+    "h2": "Ready for your next trip?",
+    "lead": "Free on Google Play, for any airline that issues a boarding pass with a barcode."
+  },
+  "foot": {
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "contact": "Contact",
+    "language": "Language",
+    "copyright": "© 2026 Studio Bridoux AB. Google Play and the Google Play logo are trademarks of Google LLC."
+  },
+  "countries": {
+    "dir": "countries",
+    "nav": "Country guides",
+    "browse": "Browse the guides for 195 countries",
+    "indexTitle": "Travel guides for 195 countries: plugs, money, water",
+    "indexDescription": "Travel essentials for 195 countries: plugs and voltage, currency, side of the road, tap water, emergency numbers, language and public holidays.",
+    "indexEyebrow": "Country guides",
+    "indexH1": "Travel essentials for 195 countries",
+    "indexLead": "Plugs, money, driving, tap water, emergency numbers and public holidays. In Flight Pass, every guide is also compared with your home country and your passport.",
+    "eyebrow": "Travel guide",
+    "title": "{name} travel guide: plugs, money, water, visa",
+    "description": "{name} travel essentials: plug types and voltage, currency, side of the road, tap water, emergency numbers, language and public holidays.",
+    "lead": "What to check before you go and once you're there. Checked {checked}.",
+    "before": "Before you go",
+    "there": "Once you're there",
+    "about": "{name} at a glance",
+    "holidays": "Public holidays",
+    "holidaysNone": "No public holidays listed for the next 12 months.",
+    "holidaysNote": "Holiday names in English.",
+    "visa": "Visa",
+    "visaV": "Depends on your passport",
+    "visaDepends": "Depends on your passport.",
+    "visaLink": "See your personalised entry rules in the app",
+    "health": "Health",
+    "healthCdc": "Read the CDC advice",
+    "healthLink": "See your vaccine list in the app",
+    "plugs": "Plugs",
+    "plugsV": "Type {types} · {volts} V",
+    "plugsDepends": "Depends on your home country.",
+    "plugsLink": "Check if your plugs fit in the app",
+    "currency": "Currency",
+    "currencyLink": "Compare to your home currency in the app",
+    "time": "Time",
+    "timeV": "Depends on where you live",
+    "timeLink": "Compare the time difference in the app",
+    "road": "On the road",
+    "roadL": "Cars drive on the left",
+    "roadR": "Cars drive on the right",
+    "water": "Tap water",
+    "waterS": "Safe to drink",
+    "waterV": "Safe in some places",
+    "waterVDetail": "Drink bottled where you're unsure",
+    "waterU": "Don't drink tap water",
+    "waterUDetail": "Drink bottled or boiled water. Avoid ice too.",
+    "emergency": "Emergency numbers",
+    "sos": {
+      "all": "All emergencies",
+      "police": "Police",
+      "ambulance": "Ambulance",
+      "fire": "Fire"
+    },
+    "language": "Language",
+    "alsoSpoken": "Also spoken: {list}",
+    "hello": "Hello: {word}",
+    "alcohol": "Alcohol",
+    "alcoholFrom": "From {age}",
+    "alcoholFromBeer": "From {age} for beer and wine",
+    "alcoholSpirits": "Spirits from {age}",
+    "alcoholNoAge": "No minimum age in law",
+    "alcoholRestricted": "Only in licensed places",
+    "alcoholRestrictedDetail": "Some areas allow none",
+    "alcoholBanned": "Alcohol is illegal",
+    "alcoholBannedDetail": "For visitors too",
+    "weekend": "Weekend",
+    "weekendDays": {
+      "fri-fri": "Friday",
+      "fri-sat": "Friday and Saturday",
+      "fri+sun": "Friday and Sunday",
+      "sun-sun": "Sunday"
+    },
+    "capital": "Capital",
+    "population": "Population",
+    "density": "{n} people per km²",
+    "area": "Area",
+    "continent": "Continent",
+    "callingCode": "Calling code",
+    "continents": {
+      "EU": "Europe",
+      "AS": "Asia",
+      "AF": "Africa",
+      "NA": "North America",
+      "SA": "South America",
+      "OC": "Oceania"
+    },
+    "faqH2": "Questions",
+    "qVisa": "{name}: do I need a visa?",
+    "aVisa": "It depends on your passport and how long you stay. Just add the country of your passport in Flight Pass, nothing else, and the {name} guide shows what you need for a short tourist stay: no visa, an e-Visa, a visa on arrival or a visa before you fly, and how long you can stay.",
+    "qPlugs": "{name}: which plugs and voltage?",
+    "aPlugs": "Plug type {types}, {volts} V.\nFlight Pass compares them with the plugs from your home country and tells you whether you need an adapter.",
+    "qWater": "{name}: is tap water safe to drink?",
+    "qRoad": "{name}: which side of the road do cars drive on?",
+    "qSos": "{name}: what is the emergency number?",
+    "qCurrency": "{name}: which currency is used?",
+    "aCurrency": "The {currency} ({code}). Flight Pass shows what it's worth in your own currency, at today's rate.",
+    "ctaH2": "Your {name} guide, compared with home",
+    "ctaLead": "Flight Pass compares plugs, money and time with your home country, shows the entry rules for your passport, and adds {name} to your travel map when you fly there.",
+    "more": "More guides in {continent}",
+    "all": "All country guides",
+    "search": "Search a country",
+    "searchNone": "No country matches."
+  }
+}

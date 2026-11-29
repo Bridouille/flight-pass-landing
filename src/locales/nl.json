@@ -1,0 +1,316 @@
+{
+  "lang": "nl",
+  "name": "Nederlands",
+  "ogLocale": "nl_NL",
+  "hl": "nl",
+  "screens": "nl",
+  "badge": "/assets/badges/nl.png",
+  "badgeAlt": "Ontdek het op Google Play",
+  "getApp": "Download de app",
+  "navLabel": "Functies",
+  "banner": {
+    "text": "Deze pagina is ook beschikbaar in het Nederlands.",
+    "action": "Bekijk in het Nederlands",
+    "close": "Sluiten"
+  },
+  "meta": {
+    "title": "Flight Pass: wallet voor instapkaarten, reiskaart en landengidsen",
+    "description": "Al je instapkaarten in één Android-app, ook offline. Meldingen voor gate en vertraging, een kaart van je bezochte landen en een gids per land. Gratis.",
+    "ogTitle": "Flight Pass: elke vlucht, elk land, één app",
+    "ogDescription": "Bewaar al je instapkaarten in één wallet, volg je vlucht van gate tot bagageband, houd bij in welke landen je bent geweest en zie voor elke reis wat je nodig hebt.",
+    "ogImageAlt": "Flight Pass: elke airline, één wallet. Een instapkaart van LAX naar JFK en een gatemelding.",
+    "appAlternateName": "Instapkaarten Wallet & Scan"
+  },
+  "hero": {
+    "eyebrow": "Instapkaarten · reiskaart · landengidsen",
+    "h1": "Elke vlucht,\nelk land.",
+    "accent": "Eén app.",
+    "text": "Bewaar al je instapkaarten in één wallet, klaar bij de gate, ook zonder bereik. Volg je vlucht van de gate tot de bagageband, houd bij in welke landen je bent geweest en zie voor elke reis wat je nodig hebt.",
+    "chips": [
+      "Gratis",
+      "Geen account",
+      "Elke airline",
+      "Werkt offline"
+    ],
+    "altHome": "Je komende en eerdere vluchten op het startscherm van Flight Pass",
+    "altWorld": "Het tabblad Wereld: een wereldbol met je bezochte landen en je voortgang per werelddeel"
+  },
+  "features": [
+    {
+      "id": "passes",
+      "nav": "Kaarten",
+      "tag": "Wallet voor instapkaarten",
+      "h2": "De instapkaart van elke airline, klaar bij de gate",
+      "text": "Bewaar al je instapkaarten, van elke airline, op één plek. Importeer de pdf uit je incheckmail, een screenshot, een .pkpass-bestand of een foto van een papieren kaart. Flight Pass leest de barcode en vult de vlucht in. Bij de gate opent de code schermvullend, op volle helderheid.",
+      "points": [
+        "Pdf, screenshot, foto of .pkpass",
+        "Werkt met elke airline",
+        "Barcode werkt offline",
+        "Overstappen in de juiste volgorde"
+      ],
+      "shot": "pass",
+      "alt": "Een instapkaart in Flight Pass met QR-code, stoel, terminal, gate en vertrektijd"
+    },
+    {
+      "id": "flights",
+      "nav": "Vluchten",
+      "tag": "Vluchtgegevens",
+      "h2": "Live updates, je vertrek- en aankomstluchthaven en je vliegtuig",
+      "text": "Live status met de terminal, de gate en de nieuwe tijd als je vertraging hebt. Tik op een luchthaven voor de lokale tijd, de start- en landingsbanen en het weer bij je landing. Tik op het vliegtuig voor een foto, het bereik en het aantal stoelen, en hoe vaak je er al mee hebt gevlogen.",
+      "points": [
+        "Live status en vertragingen",
+        "Terminal en gate",
+        "Weer bij je landing",
+        "Foto en gegevens van het vliegtuig"
+      ],
+      "shot": "delayed",
+      "alt": "Een vertraagde vlucht in Flight Pass, met de nieuwe vertrektijd"
+    },
+    {
+      "id": "alerts",
+      "nav": "Meldingen",
+      "tag": "Meldingen",
+      "h2": "Je gate, nog voor je ernaar vraagt",
+      "text": "Een herinnering voor je vertrekt, met je terminal, gate en stoel. Een aftelling tot de landing terwijl je in de lucht bent, en de bagageband aan het eind van je reis. Tik op een melding en je instapkaart opent.",
+      "points": [
+        "Terminal, gate en stoel voor je vertrekt",
+        "Een seintje als je vertraging hebt",
+        "Bagageband bij je landing",
+        "Volgende vlucht in een widget op je startscherm"
+      ],
+      "shot": "notifications",
+      "alt": "Meldingen van Flight Pass: gate en stoel voor vertrek, landingstijd tijdens de vlucht, bagageband na de landing"
+    },
+    {
+      "id": "world",
+      "nav": "Wereld",
+      "tag": "Reiskaart",
+      "h2": "Elk land waar je bent geweest, en de landen op je lijst",
+      "text": "Je vluchten vullen de kaart vanzelf in, en je kunt de landen toevoegen waar je al eerder was. Markeer waar je hierna heen wilt, verzamel ze een voor een en zie je voortgang groeien op elk werelddeel.",
+      "points": [
+        "Bezocht en Wil ik heen",
+        "195 landen, 6 werelddelen",
+        "Zoek een land, stad of luchthaven",
+        "Deel je kaart"
+      ],
+      "shot": "world",
+      "alt": "36 van de 195 landen bezocht, met de voortgang per werelddeel"
+    },
+    {
+      "id": "guides",
+      "nav": "Gidsen",
+      "tag": "Landengidsen",
+      "h2": "Een gids voor elk land, vergeleken met thuis",
+      "text": "Zie voor vertrek of je met je paspoort een visum nodig hebt, welke vaccinaties worden aangeraden en of je stekkers passen. Ter plekke zie je de valuta tegen de koers van vandaag, aan welke kant van de weg er wordt gereden, of het kraanwater veilig is en welke nummers je belt bij nood.",
+      "points": [
+        "Visum voor je paspoort",
+        "Vaccinaties en gezondheid",
+        "Stekkers: heb ik een adapter nodig?",
+        "Roaming en reisadvies",
+        "Valuta tegen de koers van vandaag",
+        "Links of rechts rijden",
+        "Kraanwater",
+        "Noodnummers"
+      ],
+      "shot": "guide",
+      "alt": "De gids voor Frankrijk: valuta vergeleken met thuis, kant van de weg, kraanwater en tijdsverschil",
+      "float": "welcome",
+      "floatAlt": "Een melding bij de landing: welkom in India, drink geen kraanwater, er wordt links gereden, en wat 500 roepie waard is"
+    },
+    {
+      "id": "stats",
+      "nav": "Statistieken",
+      "tag": "Statistieken",
+      "h2": "Je reisgeschiedenis op een 3D-wereldbol",
+      "text": "Elke route die je hebt gevlogen, getekend op een wereldbol die je kunt draaien en inzoomen. Gevlogen afstand, uren in de lucht en je favoriete airlines, luchthavens en vliegtuigen, voor altijd of per jaar. Druk op afspelen en beleef je reizen opnieuw in een korte animatie, vlucht na vlucht, langs elk land waar je naartoe bent gevlogen.",
+      "points": [
+        "Afstand en tijd in de lucht",
+        "Toproutes, -airlines en -vliegtuigen",
+        "Per jaar",
+        "Deel een afbeelding van je wereldbol"
+      ],
+      "shot": "stats",
+      "alt": "Een 3D-wereldbol met elke gevlogen route en de gevlogen afstand"
+    }
+  ],
+  "steps": {
+    "h2": "Je instapkaart op je telefoon in drie stappen",
+    "lead": "Geen app van een airline installeren voor elke reis. Check in zoals altijd en bewaar al je instapkaarten op één plek.",
+    "items": [
+      {
+        "h3": "Check in bij je airline",
+        "p": "Online, in de app van de airline of aan de balie. Je krijgt je instapkaart als pdf, als mobiele kaart of op papier."
+      },
+      {
+        "h3": "Voeg hem toe aan Flight Pass",
+        "p": "Deel de pdf of screenshot uit je e-mail, open het .pkpass-bestand of maak een foto van de papieren kaart. Flight Pass leest de barcode en vult de vlucht in."
+      },
+      {
+        "h3": "Laat hem zien bij de gate",
+        "p": "Voor vertrek krijg je een melding met je terminal en gate. Tik erop en de barcode opent schermvullend, op volle helderheid."
+      }
+    ]
+  },
+  "faq": {
+    "nav": "FAQ",
+    "h2": "Vragen",
+    "items": [
+      {
+        "q": "Werkt Flight Pass met mijn airline?",
+        "a": "Ja, als je airline je een instapkaart met een barcode geeft. Flight Pass leest de standaardbarcode op mobiele, pdf- en papieren instapkaarten, dus het werkt met gewone airlines en met budgetmaatschappijen."
+      },
+      {
+        "q": "Hoe open ik een .pkpass-instapkaart op Android?",
+        "a": "Open of deel het .pkpass-bestand met Flight Pass. De kaart wordt geïmporteerd met de barcode, en ook met de instaptijd, terminal, gate en sluitingstijd van de gate als de airline die meestuurt."
+      },
+      {
+        "q": "Werkt het offline op het vliegveld?",
+        "a": "Ja. Je instapkaarten worden op je telefoon opgeslagen, dus de barcode opent ook zonder bereik. Voor live vluchtstatus, het weer en wisselkoersen heb je wel verbinding nodig."
+      },
+      {
+        "q": "Kan ik bijhouden in welke landen ik ben geweest?",
+        "a": "Ja. Elk land waar je naartoe vliegt, komt op je kaart, en je kunt de landen toevoegen waar je al eerder was. Je kunt ook een lijst bijhouden van landen waar je nog heen wilt, en je voortgang per werelddeel zien."
+      },
+      {
+        "q": "Vertelt Flight Pass of ik een visum nodig heb?",
+        "a": "Ja. Vul in de instellingen alleen het land van je paspoort in, verder niets, en elke landengids laat zien wat je nodig hebt voor een kort toeristisch verblijf: geen visum, een e-visum, een visum bij aankomst of een visum vóór vertrek, en hoe lang je mag blijven. Check het bij de ambassade voor je boekt."
+      },
+      {
+        "q": "Heb ik een stekkeradapter nodig voor mijn reis?",
+        "a": "Elke landengids vergelijkt de stopcontacten daar met de stekkers uit je thuisland, en vertelt je of je stekkers passen of dat je een adapter nodig hebt. Je ziet ook wanneer de spanning anders is."
+      },
+      {
+        "q": "Kan ik zien met welk vliegtuig ik vlieg?",
+        "a": "Ja, zodra de airline er een heeft toegewezen. Tik op het vliegtuig op je instapkaart voor een foto, het bereik en het aantal stoelen, en hoe vaak je al met dat type hebt gevlogen."
+      },
+      {
+        "q": "Is Flight Pass gratis?",
+        "a": "Ja. De gratis versie toont advertenties, en met een eenmalige aankoop op Google Play haal je ze weg."
+      },
+      {
+        "q": "Wat gebeurt er als ik een nieuwe telefoon neem?",
+        "a": "Je houdt alles. Zet in de instellingen de Google Drive-back-up aan, dan maakt Flight Pass één keer per dag een back-up van je instapkaarten in je eigen Google Drive. Tik op je nieuwe telefoon bij het openen van de app op \"Herstel uit Google Drive\": je instapkaarten, de landen op je kaart en al je statistieken komen terug. Advertenties verwijderen is gekoppeld aan je Google-account, dus dat komt ook terug."
+      },
+      {
+        "q": "Heb ik een account nodig?",
+        "a": "Geen account en geen registratie. Een back-up van je instapkaarten in je eigen Google Drive is optioneel."
+      }
+    ]
+  },
+  "private": {
+    "h2": "Je instapkaarten blijven van jou",
+    "text": "Je instapkaarten worden op je telefoon opgeslagen, zonder account en zonder een server van mij ertussen. Alleen anonieme statistieken en crashrapporten helpen me de app te verbeteren. <a href=\"/privacy/\">Lees het privacybeleid (in het Engels)</a>."
+  },
+  "cta": {
+    "h2": "Klaar voor je volgende reis?",
+    "lead": "Gratis op Google Play, voor elke airline die een instapkaart met barcode uitgeeft."
+  },
+  "foot": {
+    "privacy": "Privacybeleid",
+    "terms": "Gebruiksvoorwaarden",
+    "contact": "Contact",
+    "language": "Taal",
+    "copyright": "© 2026 Studio Bridoux AB. Google Play en het Google Play-logo zijn handelsmerken van Google LLC."
+  },
+  "countries": {
+    "dir": "landen",
+    "nav": "Landengidsen",
+    "browse": "Bekijk de gidsen voor 195 landen",
+    "indexTitle": "Reisgidsen voor 195 landen: stekkers, geld, water",
+    "indexDescription": "Reisinfo voor 195 landen: stekkers en spanning, valuta, links of rechts rijden, kraanwater, noodnummers, taal en feestdagen.",
+    "indexEyebrow": "Landengidsen",
+    "indexH1": "Reisinfo voor 195 landen",
+    "indexLead": "Stekkers, geld, verkeer, kraanwater, noodnummers en feestdagen. In Flight Pass wordt elke gids ook vergeleken met je thuisland en je paspoort.",
+    "eyebrow": "Reisgids",
+    "title": "{name}: reisgids, stekkers, geld, visum",
+    "description": "{name} in het kort: stekkertypes en spanning, valuta, links of rechts rijden, kraanwater, noodnummers, taal en feestdagen.",
+    "lead": "Wat je checkt voor vertrek en ter plekke. Gecontroleerd in {checked}.",
+    "before": "Voor je vertrek",
+    "there": "Ter plekke",
+    "about": "{name} in het kort",
+    "holidays": "Feestdagen",
+    "holidaysNone": "Geen feestdagen bekend voor de komende 12 maanden.",
+    "holidaysNote": "Namen van feestdagen in het Engels.",
+    "visa": "Visum",
+    "visaV": "Hangt af van je paspoort",
+    "visaDepends": "Hangt af van je paspoort.",
+    "visaLink": "Bekijk je persoonlijke inreisregels in de app",
+    "health": "Gezondheid",
+    "healthCdc": "Lees het advies van de CDC",
+    "healthLink": "Bekijk je vaccinatielijst in de app",
+    "plugs": "Stekkers",
+    "plugsV": "Type {types} · {volts} V",
+    "plugsDepends": "Hangt af van je thuisland.",
+    "plugsLink": "Check in de app of je stekkers passen",
+    "currency": "Valuta",
+    "currencyLink": "Vergelijk met je eigen valuta in de app",
+    "time": "Tijd",
+    "timeV": "Hangt af van waar je woont",
+    "timeLink": "Vergelijk het tijdsverschil in de app",
+    "road": "Op de weg",
+    "roadL": "Er wordt links gereden",
+    "roadR": "Er wordt rechts gereden",
+    "water": "Kraanwater",
+    "waterS": "Veilig om te drinken",
+    "waterV": "Op sommige plekken veilig",
+    "waterVDetail": "Drink flessenwater als je twijfelt",
+    "waterU": "Drink geen kraanwater",
+    "waterUDetail": "Drink flessenwater of gekookt water. Ook geen ijs.",
+    "emergency": "Noodnummers",
+    "sos": {
+      "all": "Alle noodgevallen",
+      "police": "Politie",
+      "ambulance": "Ambulance",
+      "fire": "Brandweer"
+    },
+    "language": "Taal",
+    "alsoSpoken": "Ook gesproken: {list}",
+    "hello": "Hallo: {word}",
+    "alcohol": "Alcohol",
+    "alcoholFrom": "Vanaf {age}",
+    "alcoholFromBeer": "Vanaf {age} voor bier en wijn",
+    "alcoholSpirits": "Sterke drank vanaf {age}",
+    "alcoholNoAge": "Geen wettelijke minimumleeftijd",
+    "alcoholRestricted": "Alleen op plekken met vergunning",
+    "alcoholRestrictedDetail": "Sommige gebieden staan niets toe",
+    "alcoholBanned": "Alcohol is illegaal",
+    "alcoholBannedDetail": "Ook voor bezoekers",
+    "weekend": "Weekend",
+    "weekendDays": {
+      "fri-fri": "Vrijdag",
+      "fri-sat": "Vrijdag en zaterdag",
+      "fri+sun": "Vrijdag en zondag",
+      "sun-sun": "Zondag"
+    },
+    "capital": "Hoofdstad",
+    "population": "Inwoners",
+    "density": "{n} inwoners per km²",
+    "area": "Oppervlakte",
+    "continent": "Werelddeel",
+    "callingCode": "Landcode",
+    "continents": {
+      "EU": "Europa",
+      "AS": "Azië",
+      "AF": "Afrika",
+      "NA": "Noord-Amerika",
+      "SA": "Zuid-Amerika",
+      "OC": "Oceanië"
+    },
+    "faqH2": "Vragen",
+    "qVisa": "{name}: heb ik een visum nodig?",
+    "aVisa": "Dat hangt af van je paspoort en hoe lang je blijft. Vul in Flight Pass alleen het land van je paspoort in, verder niets, en de gids laat zien wat je nodig hebt voor een kort toeristisch verblijf: geen visum, een e-visum, een visum bij aankomst of een visum vóór vertrek, en hoe lang je mag blijven.",
+    "qPlugs": "{name}: welke stekkers en welke spanning?",
+    "aPlugs": "Stekkertype {types}, {volts} V.\nFlight Pass vergelijkt ze met de stekkers uit je thuisland en vertelt je of je een adapter nodig hebt.",
+    "qWater": "{name}: is het kraanwater veilig om te drinken?",
+    "qRoad": "{name}: rijdt het verkeer links of rechts?",
+    "qSos": "{name}: wat is het alarmnummer?",
+    "qCurrency": "{name}: welke valuta wordt er gebruikt?",
+    "aCurrency": "{currency} ({code}). Flight Pass toont de waarde in je eigen valuta, tegen de koers van vandaag.",
+    "ctaH2": "{name}: je gids, vergeleken met thuis",
+    "ctaLead": "Flight Pass vergelijkt stekkers, geld en tijd met je thuisland, toont de inreisregels voor je paspoort en zet het land op je reiskaart zodra je erheen vliegt.",
+    "more": "Meer gidsen: {continent}",
+    "all": "Alle landengidsen",
+    "search": "Zoek een land",
+    "searchNone": "Geen land gevonden."
+  }
+}

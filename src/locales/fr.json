@@ -1,0 +1,316 @@
+{
+  "lang": "fr",
+  "name": "Français",
+  "ogLocale": "fr_FR",
+  "hl": "fr",
+  "screens": "fr",
+  "badge": "/assets/badges/fr.png",
+  "badgeAlt": "Disponible sur Google Play",
+  "getApp": "Télécharger",
+  "navLabel": "Fonctionnalités",
+  "banner": {
+    "text": "Cette page existe aussi en français.",
+    "action": "Voir en français",
+    "close": "Fermer"
+  },
+  "meta": {
+    "title": "Flight Pass : cartes d'embarquement, carte de voyage et guides pays",
+    "description": "Toutes vos cartes d'embarquement dans une app Android, même hors ligne. Alertes de porte et de retard, carte des pays visités et un guide pour chaque pays. Gratuit.",
+    "ogTitle": "Flight Pass : chaque vol, chaque pays, une seule app",
+    "ogDescription": "Toutes vos cartes d'embarquement au même endroit, votre vol de la porte au tapis à bagages, la carte des pays visités et l'essentiel à savoir avant chaque voyage.",
+    "ogImageAlt": "Flight Pass : toutes les compagnies, un seul portefeuille. Une carte d'embarquement de LAX à JFK et une notification de porte.",
+    "appAlternateName": "Cartes d'embarquement Wallet"
+  },
+  "hero": {
+    "eyebrow": "Cartes d'embarquement · carte de voyage · guides pays",
+    "h1": "Chaque vol,\nchaque pays.",
+    "accent": "Une seule app.",
+    "text": "Toutes vos cartes d'embarquement au même endroit, prêtes à la porte même sans réseau. Suivez votre vol de la porte d'embarquement au tapis à bagages, gardez la trace des pays visités et voyez ce qu'il vous faut avant chaque voyage.",
+    "chips": [
+      "Gratuit",
+      "Sans compte",
+      "Toutes les compagnies",
+      "Fonctionne hors ligne"
+    ],
+    "altHome": "Vos vols à venir et passés sur l'écran d'accueil de Flight Pass",
+    "altWorld": "L'onglet Monde : un globe avec les pays visités et votre progression sur chaque continent"
+  },
+  "features": [
+    {
+      "id": "passes",
+      "nav": "Cartes",
+      "tag": "Cartes d'embarquement",
+      "h2": "La carte d'embarquement de n'importe quelle compagnie, prête à la porte",
+      "text": "Toutes vos cartes d'embarquement, de toutes les compagnies, au même endroit. Importez le PDF reçu après l'enregistrement en ligne, une capture d'écran, un fichier .pkpass ou une photo de votre carte papier. Flight Pass lit le code-barres et remplit le vol. À la porte, le code s'ouvre en plein écran, luminosité au maximum.",
+      "points": [
+        "PDF, capture, photo ou .pkpass",
+        "Toutes les compagnies",
+        "Code-barres hors ligne",
+        "Correspondances dans l'ordre"
+      ],
+      "shot": "pass",
+      "alt": "Une carte d'embarquement dans Flight Pass avec son QR code, le siège, le terminal, la porte et l'heure de départ"
+    },
+    {
+      "id": "flights",
+      "nav": "Vols",
+      "tag": "Détails du vol",
+      "h2": "Le suivi en direct, vos aéroports de départ et d'arrivée, et votre avion",
+      "text": "Le statut en direct avec le terminal, la porte et le nouvel horaire en cas de retard. Touchez un aéroport pour voir l'heure locale, les pistes et la météo à l'arrivée. Touchez l'avion pour voir sa photo, son autonomie, ses sièges, et combien de fois vous l'avez pris.",
+      "points": [
+        "Statut en direct et retards",
+        "Terminal et porte",
+        "Météo à l'arrivée",
+        "Photo et fiche de l'avion"
+      ],
+      "shot": "delayed",
+      "alt": "Un vol retardé dans Flight Pass, avec le nouvel horaire de départ"
+    },
+    {
+      "id": "alerts",
+      "nav": "Alertes",
+      "tag": "Notifications",
+      "h2": "Votre porte avant même de la chercher",
+      "text": "Un rappel avant de partir avec le terminal, la porte et le siège. Un compte à rebours jusqu'à l'atterrissage pendant le vol, et le tapis à bagages à la fin du voyage. Touchez une notification pour ouvrir votre carte d'embarquement.",
+      "points": [
+        "Terminal, porte et siège avant de partir",
+        "Une alerte en cas de retard",
+        "Tapis à bagages à l'arrivée",
+        "Prochain vol en widget"
+      ],
+      "shot": "notifications",
+      "alt": "Notifications de Flight Pass : porte et siège avant le départ, heure d'atterrissage pendant le vol, tapis à bagages à l'arrivée"
+    },
+    {
+      "id": "world",
+      "nav": "Monde",
+      "tag": "Carte de voyage",
+      "h2": "Tous les pays où vous êtes allé, et ceux qui vous font rêver",
+      "text": "Vos vols remplissent la carte tout seuls, et vous pouvez ajouter les pays visités avant. Marquez ceux que vous voulez voir ensuite, collectionnez-les un par un et regardez votre progression grandir sur chaque continent.",
+      "points": [
+        "Visités et à voir",
+        "195 pays, 6 continents",
+        "Recherche par pays, ville ou aéroport",
+        "Partagez votre carte"
+      ],
+      "shot": "world",
+      "alt": "Les pays visités, avec la progression sur chaque continent"
+    },
+    {
+      "id": "guides",
+      "nav": "Guides",
+      "tag": "Guides pays",
+      "h2": "Un guide pour chaque pays, comparé à chez vous",
+      "text": "Avant de partir, vérifiez s'il vous faut un visa avec votre passeport, quels vaccins sont conseillés et si vos prises sont compatibles. Sur place, retrouvez la devise au cours du jour, le côté de la route, si l'eau du robinet est potable et les numéros d'urgence.",
+      "points": [
+        "Visa selon votre passeport",
+        "Vaccins et santé",
+        "Prises : faut-il un adaptateur ?",
+        "Roaming et conseils aux voyageurs",
+        "Devise au cours du jour",
+        "Côté de la route",
+        "Eau du robinet",
+        "Numéros d'urgence"
+      ],
+      "shot": "guide",
+      "alt": "Le guide de la France : argent, conduite, eau du robinet et heure comparés à chez vous",
+      "float": "welcome",
+      "floatAlt": "Une notification à l'arrivée en Inde : ne buvez pas l'eau du robinet, on roule à gauche, et ce que valent 500 roupies"
+    },
+    {
+      "id": "stats",
+      "nav": "Stats",
+      "tag": "Statistiques",
+      "h2": "Votre histoire de voyage sur un globe 3D",
+      "text": "Chaque trajet que vous avez fait, tracé sur un globe à faire tourner et à zoomer. Distance parcourue, heures de vol, et vos compagnies, aéroports et avions préférés, depuis toujours ou année par année. Appuyez sur lecture pour revivre vos voyages en une courte animation, vol après vol, à travers chaque pays où vous êtes allé en avion.",
+      "points": [
+        "Distance et heures de vol",
+        "Trajets, compagnies et avions favoris",
+        "Année par année",
+        "Partagez une image de votre globe"
+      ],
+      "shot": "stats",
+      "alt": "Un globe 3D avec tous les trajets effectués et la distance parcourue"
+    }
+  ],
+  "steps": {
+    "h2": "Votre carte d'embarquement sur votre téléphone en trois étapes",
+    "lead": "Plus besoin d'installer l'app de chaque compagnie. Enregistrez-vous comme d'habitude, puis gardez toutes vos cartes au même endroit.",
+    "items": [
+      {
+        "h3": "Enregistrez-vous auprès de la compagnie",
+        "p": "En ligne, dans l'app de la compagnie ou au comptoir. Vous recevez votre carte d'embarquement en PDF, sur mobile ou sur papier."
+      },
+      {
+        "h3": "Ajoutez-la à Flight Pass",
+        "p": "Partagez le PDF ou la capture depuis votre e-mail, ouvrez le fichier .pkpass, ou prenez en photo la carte papier. Flight Pass lit le code-barres et remplit le vol."
+      },
+      {
+        "h3": "Présentez-la à la porte",
+        "p": "Avant le départ, une notification vous donne le terminal et la porte. Touchez-la et le code-barres s'ouvre en plein écran, luminosité au maximum."
+      }
+    ]
+  },
+  "faq": {
+    "nav": "FAQ",
+    "h2": "Questions",
+    "items": [
+      {
+        "q": "Flight Pass fonctionne-t-il avec ma compagnie ?",
+        "a": "Oui, si votre compagnie vous remet une carte d'embarquement avec un code-barres. Flight Pass lit le code-barres standard des cartes mobiles, PDF et papier, donc aussi bien avec les compagnies classiques qu'avec les low-cost."
+      },
+      {
+        "q": "Comment ouvrir une carte d'embarquement .pkpass sur Android ?",
+        "a": "Ouvrez ou partagez le fichier .pkpass avec Flight Pass. La carte est importée avec son code-barres, et aussi l'heure d'embarquement, le terminal, la porte et l'heure de fermeture de la porte quand la compagnie les fournit."
+      },
+      {
+        "q": "L'app fonctionne-t-elle hors ligne à l'aéroport ?",
+        "a": "Oui. Vos cartes d'embarquement sont enregistrées sur votre téléphone, le code-barres s'ouvre donc sans réseau. Le statut du vol en direct, la météo et les taux de change demandent une connexion."
+      },
+      {
+        "q": "Puis-je garder la trace des pays que j'ai visités ?",
+        "a": "Oui. Chaque pays où vous prenez l'avion s'ajoute à votre carte, et vous pouvez ajouter ceux visités avant. Vous pouvez aussi tenir une liste des pays à voir, et suivre votre progression sur chaque continent."
+      },
+      {
+        "q": "Flight Pass me dit-il si j'ai besoin d'un visa ?",
+        "a": "Oui. Indiquez simplement le pays de votre passeport dans les réglages, rien d'autre, et chaque guide pays indique ce qu'il faut pour un court séjour touristique : pas de visa, un e-Visa, un visa à l'arrivée ou un visa avant le départ, et la durée de séjour autorisée. Vérifiez auprès de l'ambassade avant de réserver."
+      },
+      {
+        "q": "Ai-je besoin d'un adaptateur de prise ?",
+        "a": "Chaque guide pays compare les prises sur place avec celles de votre pays, et vous dit si les vôtres sont compatibles ou s'il faut un adaptateur. Il vous signale aussi quand la tension est différente."
+      },
+      {
+        "q": "Puis-je savoir dans quel avion je vole ?",
+        "a": "Oui, dès que la compagnie en a attribué un. Touchez l'avion sur votre carte d'embarquement pour voir sa photo, son autonomie et son nombre de sièges, et combien de fois vous avez volé sur ce modèle."
+      },
+      {
+        "q": "Flight Pass est-il gratuit ?",
+        "a": "Oui. La version gratuite affiche des publicités, et un achat unique sur Google Play les supprime."
+      },
+      {
+        "q": "Que se passe-t-il si je change de téléphone ?",
+        "a": "Vous ne perdez rien. Activez la sauvegarde Google Drive dans les réglages, et Flight Pass sauvegarde vos cartes une fois par jour dans votre propre Google Drive. Sur le nouveau téléphone, touchez « Restaurer depuis Google Drive » à la première ouverture : vos cartes d'embarquement, les pays de votre carte et toutes vos stats reviennent. La suppression des publicités est liée à votre compte Google, elle revient donc aussi."
+      },
+      {
+        "q": "Faut-il créer un compte ?",
+        "a": "Aucun compte, aucune inscription. La sauvegarde de vos cartes dans votre propre Google Drive est facultative."
+      }
+    ]
+  },
+  "private": {
+    "h2": "Vos cartes restent les vôtres",
+    "text": "Vos cartes d'embarquement sont enregistrées sur votre téléphone, sans compte et sans aucun serveur à moi entre les deux. Seules des statistiques anonymes et des rapports de plantage m'aident à améliorer l'app. <a href=\"/privacy/\">Lire la politique de confidentialité (en anglais)</a>."
+  },
+  "cta": {
+    "h2": "Prêt pour votre prochain voyage ?",
+    "lead": "Gratuit sur Google Play, pour toute compagnie qui délivre une carte d'embarquement avec code-barres."
+  },
+  "foot": {
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
+    "contact": "Contact",
+    "language": "Langue",
+    "copyright": "© 2026 Studio Bridoux AB. Google Play et le logo Google Play sont des marques de Google LLC."
+  },
+  "countries": {
+    "dir": "pays",
+    "nav": "Guides pays",
+    "browse": "Voir les guides des 195 pays",
+    "indexTitle": "Guides de 195 pays : prises, argent, eau du robinet",
+    "indexDescription": "L'essentiel pour voyager dans 195 pays : types de prises et tension, devise, côté de la route, eau du robinet, numéros d'urgence, langue et jours fériés.",
+    "indexEyebrow": "Guides pays",
+    "indexH1": "L'essentiel pour voyager dans 195 pays",
+    "indexLead": "Prises, argent, conduite, eau du robinet, numéros d'urgence et jours fériés. Dans Flight Pass, chaque guide est aussi comparé à votre pays et à votre passeport.",
+    "eyebrow": "Guide de voyage",
+    "title": "{name} : guide de voyage, prises, argent, visa",
+    "description": "{name} en un coup d'œil : types de prises et tension, devise, côté de la route, eau du robinet, numéros d'urgence, langue et jours fériés.",
+    "lead": "Ce qu'il faut vérifier avant de partir et sur place. Vérifié en {checked}.",
+    "before": "Avant de partir",
+    "there": "Sur place",
+    "about": "{name} en un coup d'œil",
+    "holidays": "Jours fériés",
+    "holidaysNone": "Aucun jour férié dans les 12 prochains mois.",
+    "holidaysNote": "Noms des jours fériés en anglais.",
+    "visa": "Visa",
+    "visaV": "Dépend de votre passeport",
+    "visaDepends": "Dépend de votre passeport.",
+    "visaLink": "Voir vos conditions d'entrée personnalisées dans l'app",
+    "health": "Santé",
+    "healthCdc": "Lire les conseils du CDC",
+    "healthLink": "Voir votre liste de vaccins dans l'app",
+    "plugs": "Prises",
+    "plugsV": "Type {types} · {volts} V",
+    "plugsDepends": "Dépend de votre pays.",
+    "plugsLink": "Vérifiez dans l'app si vos prises sont compatibles",
+    "currency": "Devise",
+    "currencyLink": "Comparer à votre devise dans l'app",
+    "time": "Heure",
+    "timeV": "Dépend de là où vous vivez",
+    "timeLink": "Comparer le décalage horaire dans l'app",
+    "road": "Sur la route",
+    "roadL": "On roule à gauche",
+    "roadR": "On roule à droite",
+    "water": "Eau du robinet",
+    "waterS": "Potable",
+    "waterV": "Potable à certains endroits",
+    "waterVDetail": "En cas de doute, buvez de l'eau en bouteille",
+    "waterU": "Ne buvez pas l'eau du robinet",
+    "waterUDetail": "Buvez de l'eau en bouteille ou bouillie. Évitez aussi les glaçons.",
+    "emergency": "Numéros d'urgence",
+    "sos": {
+      "all": "Toutes urgences",
+      "police": "Police",
+      "ambulance": "Ambulance",
+      "fire": "Pompiers"
+    },
+    "language": "Langue",
+    "alsoSpoken": "Aussi parlé : {list}",
+    "hello": "Bonjour : {word}",
+    "alcohol": "Alcool",
+    "alcoholFrom": "Dès {age} ans",
+    "alcoholFromBeer": "Dès {age} ans pour la bière et le vin",
+    "alcoholSpirits": "Spiritueux dès {age} ans",
+    "alcoholNoAge": "Pas d'âge minimum légal",
+    "alcoholRestricted": "Uniquement dans les lieux agréés",
+    "alcoholRestrictedDetail": "Certaines régions l'interdisent totalement",
+    "alcoholBanned": "L'alcool est illégal",
+    "alcoholBannedDetail": "Pour les visiteurs aussi",
+    "weekend": "Week-end",
+    "weekendDays": {
+      "fri-fri": "Vendredi",
+      "fri-sat": "Vendredi et samedi",
+      "fri+sun": "Vendredi et dimanche",
+      "sun-sun": "Dimanche"
+    },
+    "capital": "Capitale",
+    "population": "Population",
+    "density": "{n} habitants par km²",
+    "area": "Superficie",
+    "continent": "Continent",
+    "callingCode": "Indicatif",
+    "continents": {
+      "EU": "Europe",
+      "AS": "Asie",
+      "AF": "Afrique",
+      "NA": "Amérique du Nord",
+      "SA": "Amérique du Sud",
+      "OC": "Océanie"
+    },
+    "faqH2": "Questions",
+    "qVisa": "{name} : faut-il un visa ?",
+    "aVisa": "Cela dépend de votre passeport et de la durée du séjour. Indiquez simplement le pays de votre passeport dans Flight Pass, rien d'autre, et le guide indique ce qu'il faut pour un court séjour touristique : pas de visa, un e-Visa, un visa à l'arrivée ou un visa avant le départ, et la durée de séjour autorisée.",
+    "qPlugs": "{name} : quelles prises et quelle tension ?",
+    "aPlugs": "Prises de type {types}, {volts} V.\nFlight Pass les compare avec les prises de votre pays et vous dit s'il faut un adaptateur.",
+    "qWater": "{name} : l'eau du robinet est-elle potable ?",
+    "qRoad": "{name} : de quel côté de la route roule-t-on ?",
+    "qSos": "{name} : quel est le numéro d'urgence ?",
+    "qCurrency": "{name} : quelle est la devise ?",
+    "aCurrency": "{currency} ({code}). Flight Pass vous montre sa valeur dans votre devise, au cours du jour.",
+    "ctaH2": "{name} : votre guide comparé à chez vous",
+    "ctaLead": "Flight Pass compare les prises, l'argent et l'heure avec votre pays, montre les conditions d'entrée pour votre passeport, et ajoute ce pays à votre carte de voyage quand vous y allez en avion.",
+    "more": "Autres guides : {continent}",
+    "all": "Tous les guides pays",
+    "search": "Rechercher un pays",
+    "searchNone": "Aucun pays ne correspond."
+  }
+}

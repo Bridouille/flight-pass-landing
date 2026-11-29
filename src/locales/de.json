@@ -1,0 +1,316 @@
+{
+  "lang": "de",
+  "name": "Deutsch",
+  "ogLocale": "de_DE",
+  "hl": "de",
+  "screens": "de",
+  "badge": "/assets/badges/de.png",
+  "badgeAlt": "Jetzt bei Google Play",
+  "getApp": "App laden",
+  "navLabel": "Funktionen",
+  "banner": {
+    "text": "Diese Seite gibt es auch auf Deutsch.",
+    "action": "Auf Deutsch ansehen",
+    "close": "Schließen"
+  },
+  "meta": {
+    "title": "Flight Pass: Bordkarten-Wallet, Reisekarte und Länder-Guides",
+    "description": "Alle Bordkarten in einer Android-App, auch offline. Gate- und Verspätungsalarme, eine Karte deiner bereisten Länder und ein Guide für jedes Land. Kostenlos.",
+    "ogTitle": "Flight Pass: jeder Flug, jedes Land, eine App",
+    "ogDescription": "Alle Bordkarten in einer Wallet, dein Flug vom Gate bis zum Gepäckband, eine Karte deiner bereisten Länder und alles, was du vor jeder Reise wissen musst.",
+    "ogImageAlt": "Flight Pass: jede Airline, eine Wallet. Eine Bordkarte von LAX nach JFK und eine Gate-Benachrichtigung.",
+    "appAlternateName": "Bordkarten Wallet & Scanner"
+  },
+  "hero": {
+    "eyebrow": "Bordkarten · Reisekarte · Länder-Guides",
+    "h1": "Jeder Flug,\njedes Land.",
+    "accent": "Eine App.",
+    "text": "Alle Bordkarten in einer Wallet, am Gate griffbereit, auch ohne Netz. Verfolge deinen Flug vom Gate bis zum Gepäckband, halte fest, in welchen Ländern du warst, und sieh vor jeder Reise, was du brauchst.",
+    "chips": [
+      "Kostenlos",
+      "Ohne Konto",
+      "Jede Airline",
+      "Funktioniert offline"
+    ],
+    "altHome": "Deine nächsten und vergangenen Flüge auf dem Startbildschirm von Flight Pass",
+    "altWorld": "Der Tab Welt: ein Globus mit deinen bereisten Ländern und deinem Fortschritt pro Kontinent"
+  },
+  "features": [
+    {
+      "id": "passes",
+      "nav": "Bordkarten",
+      "tag": "Bordkarten-Wallet",
+      "h2": "Die Bordkarte jeder Airline, bereit am Gate",
+      "text": "Alle Bordkarten aller Airlines an einem Ort. Importiere das PDF aus deiner Check-in-Mail, einen Screenshot, eine .pkpass-Datei oder ein Foto deiner Papier-Bordkarte. Flight Pass liest den Barcode und trägt den Flug ein. Am Gate öffnet sich der Code im Vollbild mit voller Helligkeit.",
+      "points": [
+        "PDF, Screenshot, Foto oder .pkpass",
+        "Funktioniert mit jeder Airline",
+        "Barcode auch offline",
+        "Anschlussflüge in der richtigen Reihenfolge"
+      ],
+      "shot": "pass",
+      "alt": "Eine Bordkarte in Flight Pass mit QR-Code, Sitzplatz, Terminal, Gate und Abflugzeit"
+    },
+    {
+      "id": "flights",
+      "nav": "Flüge",
+      "tag": "Flugdetails",
+      "h2": "Live-Updates, dein Abflug- und Zielflughafen und dein Flugzeug",
+      "text": "Live-Status mit Terminal, Gate und der neuen Zeit, wenn du Verspätung hast. Tippe auf einen Flughafen für Ortszeit, Start- und Landebahnen und das Wetter bei der Landung. Tippe auf das Flugzeug für Foto, Reichweite und Sitzplätze, und wie oft du schon damit geflogen bist.",
+      "points": [
+        "Live-Status und Verspätungen",
+        "Terminal und Gate",
+        "Wetter bei der Landung",
+        "Foto und Daten des Flugzeugs"
+      ],
+      "shot": "delayed",
+      "alt": "Ein verspäteter Flug in Flight Pass mit der neuen Abflugzeit"
+    },
+    {
+      "id": "alerts",
+      "nav": "Alarme",
+      "tag": "Benachrichtigungen",
+      "h2": "Dein Gate, bevor du fragst",
+      "text": "Eine Erinnerung vor der Abfahrt mit Terminal, Gate und Sitzplatz. Ein Countdown bis zur Landung, während du in der Luft bist, und das Gepäckband am Ende deiner Reise. Ein Tipp darauf öffnet deine Bordkarte.",
+      "points": [
+        "Terminal, Gate und Sitzplatz vor der Abfahrt",
+        "Ein Hinweis bei Verspätung",
+        "Gepäckband nach der Landung",
+        "Nächster Flug als Widget"
+      ],
+      "shot": "notifications",
+      "alt": "Benachrichtigungen von Flight Pass: Gate und Sitzplatz vor dem Abflug, Landezeit während des Flugs, Gepäckband nach der Landung"
+    },
+    {
+      "id": "world",
+      "nav": "Welt",
+      "tag": "Reisekarte",
+      "h2": "Jedes Land, in dem du warst, und alle auf deiner Liste",
+      "text": "Deine Flüge füllen die Karte von selbst, und du kannst die Länder hinzufügen, in denen du schon vorher warst. Markiere die, in die du als Nächstes willst, sammle sie eins nach dem anderen und sieh zu, wie dein Fortschritt auf jedem Kontinent wächst.",
+      "points": [
+        "Besucht und Möchte hin",
+        "195 Länder, 6 Kontinente",
+        "Suche nach Land, Stadt oder Flughafen",
+        "Teile deine Karte"
+      ],
+      "shot": "world",
+      "alt": "Besuchte Länder mit dem Fortschritt pro Kontinent"
+    },
+    {
+      "id": "guides",
+      "nav": "Guides",
+      "tag": "Länder-Guides",
+      "h2": "Ein Guide für jedes Land, im Vergleich zu Zuhause",
+      "text": "Vor der Reise siehst du, ob du mit deinem Pass ein Visum brauchst, welche Impfungen empfohlen sind und ob deine Stecker passen. Vor Ort siehst du die Währung zum heutigen Kurs, auf welcher Seite gefahren wird, ob das Leitungswasser trinkbar ist und welche Notrufnummern gelten.",
+      "points": [
+        "Visum für deinen Pass",
+        "Impfungen und Gesundheit",
+        "Stecker: Brauche ich einen Adapter?",
+        "Roaming und Reisehinweise",
+        "Währung zum heutigen Kurs",
+        "Links- oder Rechtsverkehr",
+        "Leitungswasser",
+        "Notrufnummern"
+      ],
+      "shot": "guide",
+      "alt": "Der Guide für Frankreich: Geld, Straßenverkehr, Leitungswasser und Zeit im Vergleich zu Zuhause",
+      "float": "welcome",
+      "floatAlt": "Eine Benachrichtigung bei der Landung in Indien: kein Leitungswasser trinken, Linksverkehr und was 500 Rupien wert sind"
+    },
+    {
+      "id": "stats",
+      "nav": "Statistik",
+      "tag": "Statistik",
+      "h2": "Deine Reisegeschichte auf einem 3D-Globus",
+      "text": "Jede Strecke, die du geflogen bist, auf einem Globus, den du drehen und zoomen kannst. Zurückgelegte Strecke, Stunden in der Luft und deine Lieblings-Airlines, -Flughäfen und -Flugzeuge, insgesamt oder Jahr für Jahr. Drück auf Play und erlebe deine Reisen in einer kurzen Animation noch einmal, Flug für Flug, durch jedes Land, in das du geflogen bist.",
+      "points": [
+        "Strecke und Zeit in der Luft",
+        "Top-Strecken, Airlines und Flugzeuge",
+        "Jahr für Jahr",
+        "Teile ein Bild deines Globus"
+      ],
+      "shot": "stats",
+      "alt": "Ein 3D-Globus mit allen geflogenen Strecken und der zurückgelegten Strecke"
+    }
+  ],
+  "steps": {
+    "h2": "Deine Bordkarte in drei Schritten aufs Handy",
+    "lead": "Keine eigene App für jede Airline. Check wie gewohnt ein und hab alle Bordkarten an einem Ort.",
+    "items": [
+      {
+        "h3": "Check bei deiner Airline ein",
+        "p": "Online, in der App der Airline oder am Schalter. Du bekommst deine Bordkarte als PDF, als mobile Bordkarte oder auf Papier."
+      },
+      {
+        "h3": "Füge sie zu Flight Pass hinzu",
+        "p": "Teile das PDF oder den Screenshot aus deiner Mail, öffne die .pkpass-Datei oder fotografiere die Papier-Bordkarte. Flight Pass liest den Barcode und trägt den Flug ein."
+      },
+      {
+        "h3": "Zeig sie am Gate",
+        "p": "Vor dem Abflug bringt dir eine Benachrichtigung Terminal und Gate. Ein Tipp darauf öffnet den Barcode im Vollbild, mit voller Helligkeit."
+      }
+    ]
+  },
+  "faq": {
+    "nav": "FAQ",
+    "h2": "Fragen",
+    "items": [
+      {
+        "q": "Funktioniert Flight Pass mit meiner Airline?",
+        "a": "Ja, wenn deine Airline dir eine Bordkarte mit Barcode gibt. Flight Pass liest den Standard-Barcode auf mobilen, PDF- und Papier-Bordkarten, also bei klassischen Airlines genauso wie bei Billigfliegern."
+      },
+      {
+        "q": "Wie öffne ich eine .pkpass-Bordkarte auf Android?",
+        "a": "Öffne oder teile die .pkpass-Datei mit Flight Pass. Die Bordkarte wird mit Barcode importiert, und auch mit Boarding-Zeit, Terminal, Gate und Gate-Schluss, wenn die Airline sie mitliefert."
+      },
+      {
+        "q": "Funktioniert die App offline am Flughafen?",
+        "a": "Ja. Deine Bordkarten sind auf deinem Handy gespeichert, der Barcode öffnet sich also auch ohne Netz. Live-Flugstatus, Wetter und Wechselkurse brauchen eine Verbindung."
+      },
+      {
+        "q": "Kann ich festhalten, in welchen Ländern ich war?",
+        "a": "Ja. Jedes Land, in das du fliegst, kommt automatisch auf deine Karte, und du kannst die Länder hinzufügen, in denen du schon vorher warst. Außerdem kannst du eine Liste der Länder führen, in die du noch willst, und deinen Fortschritt pro Kontinent sehen."
+      },
+      {
+        "q": "Sagt mir Flight Pass, ob ich ein Visum brauche?",
+        "a": "Ja. Trag in den Einstellungen nur das Land deines Passes ein, sonst nichts, dann zeigt jeder Länder-Guide, was du für einen kurzen Urlaubsaufenthalt brauchst: kein Visum, ein e-Visum, ein Visum bei Ankunft oder ein Visum vor dem Flug, und wie lange du bleiben darfst. Prüf es vor der Buchung bei der Botschaft."
+      },
+      {
+        "q": "Brauche ich einen Reiseadapter?",
+        "a": "Jeder Länder-Guide vergleicht die Steckdosen dort mit den Steckern aus deinem Heimatland und sagt dir, ob deine passen oder ob du einen Adapter brauchst. Auch eine andere Netzspannung wird angezeigt."
+      },
+      {
+        "q": "Kann ich sehen, mit welchem Flugzeug ich fliege?",
+        "a": "Ja, sobald die Airline eines zugeteilt hat. Tippe auf der Bordkarte auf das Flugzeug, um Foto, Reichweite und Sitzplätze zu sehen, und wie oft du schon mit diesem Typ geflogen bist."
+      },
+      {
+        "q": "Ist Flight Pass kostenlos?",
+        "a": "Ja. Die kostenlose Version zeigt Werbung, ein einmaliger Kauf bei Google Play entfernt sie."
+      },
+      {
+        "q": "Was passiert, wenn ich ein neues Handy bekomme?",
+        "a": "Du verlierst nichts. Schalte in den Einstellungen die Google-Drive-Sicherung ein, dann sichert Flight Pass deine Bordkarten einmal am Tag in deinem eigenen Google Drive. Tippe auf dem neuen Handy beim ersten Öffnen auf „Aus Google Drive wiederherstellen“: deine Bordkarten, die Länder auf deiner Karte und deine ganze Statistik sind wieder da. Das Entfernen der Werbung hängt an deinem Google-Konto und kommt also auch mit."
+      },
+      {
+        "q": "Brauche ich ein Konto?",
+        "a": "Kein Konto, keine Anmeldung. Eine Sicherung deiner Bordkarten in deinem eigenen Google Drive ist optional."
+      }
+    ]
+  },
+  "private": {
+    "h2": "Deine Bordkarten bleiben deine",
+    "text": "Deine Bordkarten sind auf deinem Handy gespeichert, ohne Konto und ohne einen Server von mir dazwischen. Nur anonyme Statistiken und Absturzberichte helfen mir, die App zu verbessern. <a href=\"/privacy/\">Datenschutzerklärung lesen (Englisch)</a>."
+  },
+  "cta": {
+    "h2": "Bereit für deine nächste Reise?",
+    "lead": "Kostenlos bei Google Play, für jede Airline, die eine Bordkarte mit Barcode ausstellt."
+  },
+  "foot": {
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontakt",
+    "language": "Sprache",
+    "copyright": "© 2026 Studio Bridoux AB. Google Play und das Google Play-Logo sind Marken von Google LLC."
+  },
+  "countries": {
+    "dir": "laender",
+    "nav": "Länder-Guides",
+    "browse": "Zu den Guides für 195 Länder",
+    "indexTitle": "Reiseinfos für 195 Länder: Stecker, Geld, Wasser",
+    "indexDescription": "Reiseinfos für 195 Länder: Steckertypen und Spannung, Währung, Links- oder Rechtsverkehr, Leitungswasser, Notrufnummern, Sprache und Feiertage.",
+    "indexEyebrow": "Länder-Guides",
+    "indexH1": "Reiseinfos für 195 Länder",
+    "indexLead": "Stecker, Geld, Straßenverkehr, Leitungswasser, Notrufnummern und Feiertage. In Flight Pass wird jeder Guide außerdem mit deinem Zuhause und deinem Pass verglichen.",
+    "eyebrow": "Reise-Guide",
+    "title": "Reiseinfos {name}: Stecker, Geld, Wasser, Visum",
+    "description": "{name} auf einen Blick: Steckertypen und Spannung, Währung, Links- oder Rechtsverkehr, Leitungswasser, Notrufnummern, Sprache und Feiertage.",
+    "lead": "Was du vor der Reise und vor Ort wissen solltest. Geprüft im {checked}.",
+    "before": "Vor der Reise",
+    "there": "Vor Ort",
+    "about": "{name} auf einen Blick",
+    "holidays": "Feiertage",
+    "holidaysNone": "Keine Feiertage in den nächsten 12 Monaten.",
+    "holidaysNote": "Namen der Feiertage auf Englisch.",
+    "visa": "Visum",
+    "visaV": "Hängt von deinem Pass ab",
+    "visaDepends": "Hängt von deinem Pass ab.",
+    "visaLink": "Deine persönlichen Einreiseregeln in der App",
+    "health": "Gesundheit",
+    "healthCdc": "Empfehlungen der CDC lesen",
+    "healthLink": "Deine Impfliste in der App",
+    "plugs": "Stecker",
+    "plugsV": "Typ {types} · {volts} V",
+    "plugsDepends": "Hängt von deinem Heimatland ab.",
+    "plugsLink": "Prüfe in der App, ob deine Stecker passen",
+    "currency": "Währung",
+    "currencyLink": "Mit deiner Heimatwährung in der App vergleichen",
+    "time": "Zeit",
+    "timeV": "Hängt davon ab, wo du wohnst",
+    "timeLink": "Den Zeitunterschied in der App vergleichen",
+    "road": "Im Straßenverkehr",
+    "roadL": "Linksverkehr",
+    "roadR": "Rechtsverkehr",
+    "water": "Leitungswasser",
+    "waterS": "Trinkbar",
+    "waterV": "Nur an manchen Orten trinkbar",
+    "waterVDetail": "Im Zweifel Wasser aus der Flasche",
+    "waterU": "Kein Leitungswasser trinken",
+    "waterUDetail": "Wasser aus der Flasche oder abgekocht trinken. Auch kein Eis.",
+    "emergency": "Notrufnummern",
+    "sos": {
+      "all": "Alle Notfälle",
+      "police": "Polizei",
+      "ambulance": "Rettungsdienst",
+      "fire": "Feuerwehr"
+    },
+    "language": "Sprache",
+    "alsoSpoken": "Auch gesprochen: {list}",
+    "hello": "Hallo: {word}",
+    "alcohol": "Alkohol",
+    "alcoholFrom": "Ab {age}",
+    "alcoholFromBeer": "Ab {age} für Bier und Wein",
+    "alcoholSpirits": "Spirituosen ab {age}",
+    "alcoholNoAge": "Kein gesetzliches Mindestalter",
+    "alcoholRestricted": "Nur in lizenzierten Lokalen",
+    "alcoholRestrictedDetail": "Manche Gebiete erlauben keinen",
+    "alcoholBanned": "Alkohol ist verboten",
+    "alcoholBannedDetail": "Auch für Besucher",
+    "weekend": "Wochenende",
+    "weekendDays": {
+      "fri-fri": "Freitag",
+      "fri-sat": "Freitag und Samstag",
+      "fri+sun": "Freitag und Sonntag",
+      "sun-sun": "Sonntag"
+    },
+    "capital": "Hauptstadt",
+    "population": "Einwohner",
+    "density": "{n} Einwohner pro km²",
+    "area": "Fläche",
+    "continent": "Kontinent",
+    "callingCode": "Vorwahl",
+    "continents": {
+      "EU": "Europa",
+      "AS": "Asien",
+      "AF": "Afrika",
+      "NA": "Nordamerika",
+      "SA": "Südamerika",
+      "OC": "Ozeanien"
+    },
+    "faqH2": "Fragen",
+    "qVisa": "{name}: Brauche ich ein Visum?",
+    "aVisa": "Das hängt von deinem Pass und der Dauer deines Aufenthalts ab. Trag in Flight Pass nur das Land deines Passes ein, sonst nichts, dann zeigt der Guide, was du für einen kurzen Urlaubsaufenthalt brauchst: kein Visum, ein e-Visum, ein Visum bei Ankunft oder ein Visum vor dem Flug, und wie lange du bleiben darfst.",
+    "qPlugs": "{name}: Welche Stecker und welche Spannung?",
+    "aPlugs": "Steckertyp {types}, {volts} V.\nFlight Pass vergleicht sie mit den Steckern aus deinem Heimatland und sagt dir, ob du einen Adapter brauchst.",
+    "qWater": "{name}: Ist das Leitungswasser trinkbar?",
+    "qRoad": "{name}: Links- oder Rechtsverkehr?",
+    "qSos": "{name}: Wie lautet die Notrufnummer?",
+    "qCurrency": "{name}: Welche Währung gilt?",
+    "aCurrency": "{currency} ({code}). Flight Pass zeigt dir den Wert in deiner Währung, zum heutigen Kurs.",
+    "ctaH2": "Dein Guide für {name}, im Vergleich zu Zuhause",
+    "ctaLead": "Flight Pass vergleicht Stecker, Geld und Zeit mit deinem Heimatland, zeigt die Einreiseregeln für deinen Pass und trägt {name} in deine Reisekarte ein, wenn du hinfliegst.",
+    "more": "Weitere Guides: {continent}",
+    "all": "Alle Länder-Guides",
+    "search": "Land suchen",
+    "searchNone": "Kein Land gefunden."
+  }
+}
